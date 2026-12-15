@@ -10,6 +10,12 @@ se mantiene intacto. Este script:
 3. guarda una copia auditable en `powerbi/layout_reporte.json`;
 4. reemplaza únicamente la entrada `Report/Layout` del PBIX.
 
+> El PBIX debe estar en formato legacy (`Report/Layout`). Si Power BI Desktop lo
+> guardó con el formato PBIR (`Report/definition/...`), el script se detiene para
+> no dañar el informe: desactiva la opción *Almacenar informes con formato de
+> metadatos mejorado (PBIR)* en Power BI Desktop, guarda una copia y vuelve a
+> ejecutarlo.
+
 Uso:
     python src/build_powerbi_report.py
     python src/build_powerbi_report.py --dry-run   # no modifica el PBIX
@@ -20,6 +26,7 @@ from __future__ import annotations
 import argparse
 import json
 import shutil
+import zipfile
 from datetime import datetime
 from pathlib import Path
 
@@ -401,6 +408,19 @@ def main() -> None:
         return
     if not PBIX.exists():
         raise FileNotFoundError(f"No se encontró el PBIX: {PBIX}")
+
+    with zipfile.ZipFile(PBIX) as z:
+        nombres = set(z.namelist())
+    if "Report/definition/pages/pages.json" in nombres:
+        raise SystemExit(
+            "El PBIX usa el formato PBIR (Report/definition/...), no el layout legacy.\n"
+            "Para regenerar el informe con este script:\n"
+            "  1. abre el PBIX en Power BI Desktop;\n"
+            "  2. desactiva Archivo > Opciones > Características en vista previa >\n"
+            "     'Almacenar informes con formato de metadatos mejorado (PBIR)';\n"
+            "  3. guarda una copia y ejecuta de nuevo este script.\n"
+            "También puedes partir de powerbi/_backup/*_original_sin_reporte.pbix."
+        )
 
     if not args.sin_respaldo:
         BACKUP_DIR.mkdir(parents=True, exist_ok=True)

@@ -150,6 +150,8 @@ python src/build_powerbi_report.py
 `build_powerbi_report.py` conserva el `DataModel` y reemplaza únicamente `Report/Layout`. Antes de escribir, guarda una copia en `powerbi/_backup/` y deja el layout legible en `powerbi/layout_reporte.json`. Usa `--dry-run` para auditar sin tocar el PBIX.
 
 > La versión en línea se publicó con **Publicar en la web**. Si regeneras el layout, vuelve a abrir el PBIX en Power BI Desktop y usa `Inicio → Publicar` para actualizar el enlace; la URL se mantiene.
+>
+> Tras la publicación, Power BI Desktop guardó el PBIX en formato **PBIR** (`Report/definition/...`). `build_powerbi_report.py` genera el layout legacy: para volver a ejecutarlo, guarda una copia con PBIR desactivado o parte de `powerbi/_backup/`. La auditoría (`audit_pbix.py`) funciona con ambos formatos.
 
 ## 7. Notebooks
 

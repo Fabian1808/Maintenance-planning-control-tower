@@ -27,7 +27,10 @@ python src/audit_pbix.py             # auditoría opcional (pip install pbixray)
 - conserva el `DataModel` del PBIX y reemplaza solo `Report/Layout`;
 - valida que todas las tablas, columnas y medidas usadas existan en `modelo_dax.json`;
 - guarda una copia de seguridad en `_backup/`;
-- permite `--dry-run` para generar solo `layout_reporte.json`.
+- permite `--dry-run` para generar solo `layout_reporte.json`;
+- se detiene si el PBIX está en formato PBIR (`Report/definition/...`), que Power BI Desktop usa al guardar con metadatos mejorados.
+
+`audit_pbix.py` reconoce ambos formatos y valida páginas, posiciones y campos del informe.
 
 ## Páginas
 
