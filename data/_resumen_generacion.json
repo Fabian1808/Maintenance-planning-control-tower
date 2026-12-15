@@ -1,0 +1,20 @@
+{
+  "semilla": 20261214,
+  "fecha_corte": "2026-12-13",
+  "capacidad_semanal_h": 480.0,
+  "equipos": 60,
+  "ordenes": 4421,
+  "avisos": 1513,
+  "operaciones": 13323,
+  "reservas": 3696,
+  "filas_programa": 3622,
+  "backlog_horas": 2145.57,
+  "backlog_semanas": 4.47,
+  "backlog_correctivo_horas": 1536.02,
+  "backlog_correctivo_semanas": 3.2,
+  "ordenes_backlog": 291,
+  "top15_equipos": 9,
+  "pareto_top15_share_backlog_correctivo": 0.75,
+  "cumplimiento_2025": 0.87,
+  "cumplimiento_2026": 0.8
+}

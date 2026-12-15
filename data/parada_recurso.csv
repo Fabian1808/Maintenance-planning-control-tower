@@ -1,0 +1,19 @@
+﻿parada_id,recurso,especialidad,tipo,personas,costo_hora_usd,horas_disponibles_turno,dias_disponibles,horas_disponibles,horas_demandadas,horas_extra_requeridas,costo_total_usd
+PAR-2026-01,Cuadrilla Servicios,Servicios,Interno,6,36,72,10,720,218.0,0.0,7848.0
+PAR-2026-01,Cuadrilla Mecánica Molienda,Mecánica,Interno,10,38,120,10,1200,852.0,0.0,32376.0
+PAR-2026-01,Cuadrilla Mecánica Chancado,Mecánica,Interno,6,38,72,10,720,280.0,0.0,10640.0
+PAR-2026-01,Cuadrilla Eléctrica,Eléctrica,Interno,5,42,60,10,600,280.0,0.0,11760.0
+PAR-2026-01,Cuadrilla Instrumentación,Instrumentación,Interno,4,42,48,10,480,176.0,0.0,7392.0
+PAR-2026-01,Contratista Revestimientos SAG,Mecánica,Contratista,8,72,96,10,960,2896.0,1936.0,208512.0
+PAR-2026-01,Contratista Cóncavas,Mecánica,Contratista,8,68,96,10,960,704.0,0.0,47872.0
+PAR-2026-01,Contratista Flotación,Mecánica,Contratista,10,60,120,10,1200,1304.0,104.0,78240.0
+PAR-2026-01,Contratista Filtrado,Mecánica,Contratista,6,58,72,10,720,456.0,0.0,26448.0
+PAR-2027-01,Cuadrilla Servicios,Servicios,Interno,6,36,72,10,720,218.0,0.0,7848.0
+PAR-2027-01,Cuadrilla Mecánica Molienda,Mecánica,Interno,10,38,120,10,1200,852.0,0.0,32376.0
+PAR-2027-01,Cuadrilla Mecánica Chancado,Mecánica,Interno,6,38,72,10,720,280.0,0.0,10640.0
+PAR-2027-01,Cuadrilla Eléctrica,Eléctrica,Interno,5,42,60,10,600,280.0,0.0,11760.0
+PAR-2027-01,Cuadrilla Instrumentación,Instrumentación,Interno,4,42,48,10,480,176.0,0.0,7392.0
+PAR-2027-01,Contratista Revestimientos SAG,Mecánica,Contratista,8,72,96,10,960,2896.0,1936.0,208512.0
+PAR-2027-01,Contratista Cóncavas,Mecánica,Contratista,8,68,96,10,960,704.0,0.0,47872.0
+PAR-2027-01,Contratista Flotación,Mecánica,Contratista,10,60,120,10,1200,1304.0,104.0,78240.0
+PAR-2027-01,Contratista Filtrado,Mecánica,Contratista,6,58,72,10,720,456.0,0.0,26448.0

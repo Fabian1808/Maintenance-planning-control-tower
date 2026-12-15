@@ -1,0 +1,10 @@
+recurso,especialidad,tipo,personas,horas_disponibles,horas_demandadas,horas_extra_requeridas,utilizacion_pct,costo_total_usd
+Cuadrilla Servicios,Servicios,Interno,6,720,218.0,0.0,30.277777777777775,7848.0
+Cuadrilla Mecánica Molienda,Mecánica,Interno,10,1200,852.0,0.0,71.0,32376.0
+Cuadrilla Mecánica Chancado,Mecánica,Interno,6,720,280.0,0.0,38.88888888888889,10640.0
+Cuadrilla Eléctrica,Eléctrica,Interno,5,600,280.0,0.0,46.666666666666664,11760.0
+Cuadrilla Instrumentación,Instrumentación,Interno,4,480,176.0,0.0,36.666666666666664,7392.0
+Contratista Revestimientos SAG,Mecánica,Contratista,8,960,2896.0,1936.0,301.6666666666667,208512.0
+Contratista Cóncavas,Mecánica,Contratista,8,960,704.0,0.0,73.33333333333333,47872.0
+Contratista Flotación,Mecánica,Contratista,10,1200,1304.0,104.0,108.66666666666667,78240.0
+Contratista Filtrado,Mecánica,Contratista,6,720,456.0,0.0,63.33333333333333,26448.0

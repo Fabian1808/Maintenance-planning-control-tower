@@ -1,0 +1,37 @@
+etiqueta,orden_cat,barra,valor
+"01 · A010 · Permisos, LOTO y charla de seguridad M",1,0 Offset,0.0
+"01 · A010 · Permisos, LOTO y charla de seguridad M",1,1 Crítica,4.0
+"02 · A020 · Aislamiento, drenaje y lavado molino S",2,0 Offset,4.0
+"02 · A020 · Aislamiento, drenaje y lavado molino S",2,1 Crítica,14.0
+03 · F020 · Cambio de telas y placas filtro prensa,3,0 Offset,4.0
+03 · F020 · Cambio de telas y placas filtro prensa,3,2 No crítica,36.0
+04 · D020 · Cambio de cóncavas chancadora primaria,4,0 Offset,4.0
+04 · D020 · Cambio de cóncavas chancadora primaria,4,2 No crítica,40.0
+05 · E030 · Cambio de rotores y estatores celdas C,5,0 Offset,4.0
+05 · E030 · Cambio de rotores y estatores celdas C,5,2 No crítica,44.0
+06 · E020 · Cambio de rotores y estatores celdas C,6,0 Offset,4.0
+06 · E020 · Cambio de rotores y estatores celdas C,6,2 No crítica,48.0
+07 · A030 · Desarme de tapas y retiro de pernos SA,7,0 Offset,18.0
+07 · A030 · Desarme de tapas y retiro de pernos SA,7,1 Crítica,16.0
+08 · A040 · Retiro de revestimientos desgastados S,8,0 Offset,34.0
+08 · A040 · Retiro de revestimientos desgastados S,8,1 Crítica,34.0
+09 · E050 · Revestimiento epóxico de celda CE-FL-0,9,0 Offset,52.0
+09 · E050 · Revestimiento epóxico de celda CE-FL-0,9,2 No crítica,48.0
+10 · B050 · Montaje de revestimientos nuevos molin,10,0 Offset,52.0
+10 · B050 · Montaje de revestimientos nuevos molin,10,2 No crítica,52.0
+11 · A050 · Inspección dimensional y grietas de ca,11,0 Offset,68.0
+11 · A050 · Inspección dimensional y grietas de ca,11,1 Crítica,8.0
+12 · A055 · Reemplazo de trommel y criba interna S,12,0 Offset,76.0
+12 · A055 · Reemplazo de trommel y criba interna S,12,1 Crítica,22.0
+13 · A060 · Cambio de sellos y limpieza de chumace,13,0 Offset,98.0
+13 · A060 · Cambio de sellos y limpieza de chumace,13,1 Crítica,16.0
+14 · A070 · Montaje de revestimientos nuevos SAG,14,0 Offset,114.0
+14 · A070 · Montaje de revestimientos nuevos SAG,14,1 Crítica,68.0
+15 · A080 · Ajuste de tornillería y torque SAG,15,0 Offset,182.0
+15 · A080 · Ajuste de tornillería y torque SAG,15,1 Crítica,12.0
+16 · A090 · Prueba de giro en vacío y alineamiento,16,0 Offset,194.0
+16 · A090 · Prueba de giro en vacío y alineamiento,16,1 Crítica,10.0
+17 · A100 · Prueba de molienda y liberación SAG,17,0 Offset,204.0
+17 · A100 · Prueba de molienda y liberación SAG,17,1 Crítica,12.0
+"18 · Z010 · Prueba integral, limpieza y liberación",18,0 Offset,216.0
+"18 · Z010 · Prueba integral, limpieza y liberación",18,1 Crítica,8.0

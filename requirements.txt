@@ -1,0 +1,15 @@
+# Entorno Python del proyecto (Python 3.13)
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.9
+openpyxl>=3.1
+reportlab>=4.0
+nbformat>=5.10
+nbclient>=0.10
+ipykernel>=6.29
+
+# El modelo SQL se ejecuta con sqlite3 (incluido en la biblioteca estándar de Python).
+# Power BI Desktop se usa para el dashboard; no requiere dependencias Python.
+
+# Opcional: auditoría del PBIX (python src/audit_pbix.py)
+# pbixray>=0.15

@@ -1,0 +1,89 @@
+etiqueta,orden_cat,barra,valor
+"01 · A010 · Permisos, LOTO y charla de segurid",1,0 Offset,0.0
+"01 · A010 · Permisos, LOTO y charla de segurid",1,1 Crítica,4.0
+02 · B010 · LOTO y aislamiento molino de bolas,2,0 Offset,0.0
+02 · B010 · LOTO y aislamiento molino de bolas,2,2 No crítica,4.0
+03 · C010 · LOTO y aislamiento bombas de pulpa,3,0 Offset,0.0
+03 · C010 · LOTO y aislamiento bombas de pulpa,3,2 No crítica,4.0
+04 · D010 · LOTO línea chancado y limpieza,4,0 Offset,0.0
+04 · D010 · LOTO línea chancado y limpieza,4,2 No crítica,4.0
+05 · E010 · LOTO y drenaje celdas de flotación,5,0 Offset,0.0
+05 · E010 · LOTO y drenaje celdas de flotación,5,2 No crítica,4.0
+06 · F010 · LOTO y aislamiento espesadores y f,6,0 Offset,0.0
+06 · F010 · LOTO y aislamiento espesadores y f,6,2 No crítica,4.0
+07 · G040 · Inspección de compresores y cambio,7,0 Offset,0.0
+07 · G040 · Inspección de compresores y cambio,7,2 No crítica,14.0
+08 · G010 · Mantenimiento de subestación y pru,8,0 Offset,0.0
+08 · G010 · Mantenimiento de subestación y pru,8,2 No crítica,24.0
+09 · G030 · Calibración de instrumentación crí,9,0 Offset,0.0
+09 · G030 · Calibración de instrumentación crí,9,2 No crítica,24.0
+10 · G020 · Cambio de variador de frecuencia c,10,0 Offset,0.0
+10 · G020 · Cambio de variador de frecuencia c,10,2 No crítica,32.0
+11 · B020 · Drenaje y lavado molino de bolas 1,11,0 Offset,4.0
+11 · B020 · Drenaje y lavado molino de bolas 1,11,2 No crítica,8.0
+12 · F040 · Reemplazo de bomba de agua de sell,12,0 Offset,4.0
+12 · F040 · Reemplazo de bomba de agua de sell,12,2 No crítica,10.0
+13 · C040 · Cambio de impulsor y liner bomba B,13,0 Offset,4.0
+13 · C040 · Cambio de impulsor y liner bomba B,13,2 No crítica,12.0
+"14 · A020 · Aislamiento, drenaje y lavado moli",14,0 Offset,4.0
+"14 · A020 · Aislamiento, drenaje y lavado moli",14,1 Crítica,14.0
+15 · C020 · Cambio de sellos mecánicos y rodam,15,0 Offset,4.0
+15 · C020 · Cambio de sellos mecánicos y rodam,15,2 No crítica,20.0
+16 · E040 · Mantenimiento de sopladores y válv,16,0 Offset,4.0
+16 · E040 · Mantenimiento de sopladores y válv,16,2 No crítica,20.0
+17 · D040 · Cambio de bujes y sello de eje exc,17,0 Offset,4.0
+17 · D040 · Cambio de bujes y sello de eje exc,17,2 No crítica,24.0
+18 · F030 · Mantenimiento de rastrillo y trans,18,0 Offset,4.0
+18 · F030 · Mantenimiento de rastrillo y trans,18,2 No crítica,28.0
+19 · D030 · Cambio de mantle y bowl liner chan,19,0 Offset,4.0
+19 · D030 · Cambio de mantle y bowl liner chan,19,2 No crítica,32.0
+20 · F020 · Cambio de telas y placas filtro pr,20,0 Offset,4.0
+20 · F020 · Cambio de telas y placas filtro pr,20,2 No crítica,36.0
+21 · D020 · Cambio de cóncavas chancadora prim,21,0 Offset,4.0
+21 · D020 · Cambio de cóncavas chancadora prim,21,2 No crítica,40.0
+22 · E030 · Cambio de rotores y estatores celd,22,0 Offset,4.0
+22 · E030 · Cambio de rotores y estatores celd,22,2 No crítica,44.0
+23 · E020 · Cambio de rotores y estatores celd,23,0 Offset,4.0
+23 · E020 · Cambio de rotores y estatores celd,23,2 No crítica,48.0
+24 · B030 · Retiro de revestimientos molino de,24,0 Offset,12.0
+24 · B030 · Retiro de revestimientos molino de,24,2 No crítica,28.0
+25 · A030 · Desarme de tapas y retiro de perno,25,0 Offset,18.0
+25 · A030 · Desarme de tapas y retiro de perno,25,1 Crítica,16.0
+26 · C030 · Revestimiento de ciclones y cambio,26,0 Offset,24.0
+26 · C030 · Revestimiento de ciclones y cambio,26,2 No crítica,16.0
+27 · A040 · Retiro de revestimientos desgastad,27,0 Offset,34.0
+27 · A040 · Retiro de revestimientos desgastad,27,1 Crítica,34.0
+28 · D050 · Inspección de faja FA-01 y cambio ,28,0 Offset,36.0
+28 · D050 · Inspección de faja FA-01 y cambio ,28,2 No crítica,12.0
+29 · C050 · Prueba de bombas de pulpa y libera,29,0 Offset,40.0
+29 · C050 · Prueba de bombas de pulpa y libera,29,2 No crítica,6.0
+30 · F050 · Pruebas y liberación espesamiento ,30,0 Offset,40.0
+30 · F050 · Pruebas y liberación espesamiento ,30,2 No crítica,6.0
+31 · B040 · Inspección de carcasa y cambio de ,31,0 Offset,40.0
+31 · B040 · Inspección de carcasa y cambio de ,31,2 No crítica,12.0
+32 · D060 · Pruebas y liberación chancado,32,0 Offset,48.0
+32 · D060 · Pruebas y liberación chancado,32,2 No crítica,8.0
+33 · E050 · Revestimiento epóxico de celda CE-,33,0 Offset,52.0
+33 · E050 · Revestimiento epóxico de celda CE-,33,2 No crítica,48.0
+34 · B050 · Montaje de revestimientos nuevos m,34,0 Offset,52.0
+34 · B050 · Montaje de revestimientos nuevos m,34,2 No crítica,52.0
+35 · A050 · Inspección dimensional y grietas d,35,0 Offset,68.0
+35 · A050 · Inspección dimensional y grietas d,35,1 Crítica,8.0
+36 · A055 · Reemplazo de trommel y criba inter,36,0 Offset,76.0
+36 · A055 · Reemplazo de trommel y criba inter,36,1 Crítica,22.0
+37 · A060 · Cambio de sellos y limpieza de chu,37,0 Offset,98.0
+37 · A060 · Cambio de sellos y limpieza de chu,37,1 Crítica,16.0
+38 · E060 · Pruebas hidráulicas y liberación f,38,0 Offset,100.0
+38 · E060 · Pruebas hidráulicas y liberación f,38,2 No crítica,8.0
+"39 · B060 · Torque, prueba de giro y liberació",39,0 Offset,104.0
+"39 · B060 · Torque, prueba de giro y liberació",39,2 No crítica,16.0
+40 · A070 · Montaje de revestimientos nuevos S,40,0 Offset,114.0
+40 · A070 · Montaje de revestimientos nuevos S,40,1 Crítica,68.0
+41 · A080 · Ajuste de tornillería y torque SAG,41,0 Offset,182.0
+41 · A080 · Ajuste de tornillería y torque SAG,41,1 Crítica,12.0
+42 · A090 · Prueba de giro en vacío y alineami,42,0 Offset,194.0
+42 · A090 · Prueba de giro en vacío y alineami,42,1 Crítica,10.0
+43 · A100 · Prueba de molienda y liberación SA,43,0 Offset,204.0
+43 · A100 · Prueba de molienda y liberación SA,43,1 Crítica,12.0
+"44 · Z010 · Prueba integral, limpieza y libera",44,0 Offset,216.0
+"44 · Z010 · Prueba integral, limpieza y libera",44,1 Crítica,8.0

@@ -1,0 +1,19 @@
+actividad_id,es_critica_actividad,matnr,descripcion_material,cantidad,stock_actual,disponible,fecha_requerida,fecha_disponibilidad,desfase_dias,lead_time_dias,proveedor,estado_entrega,costo_total_usd
+A055,Sí,10000131,Trommel SAG unidad,1,0,Parcial,2027-01-19,2027-01-22,3,110,Metso,En tránsito,48000.0
+A060,Sí,10000132,Sello de chumacera molino SAG,2,2,Sí,2027-01-20,2027-01-20,0,50,Metso,En almacén,7200.0
+A070,Sí,10000103,Juego de revestimientos molino SAG,1,1,Parcial,2027-01-21,2027-01-24,3,90,ME Elecmetal,En tránsito,185000.0
+A070,Sí,10000129,Perno de revestimiento SAG,120,240,Sí,2027-01-21,2027-01-21,0,30,ME Elecmetal,En almacén,10200.0
+B050,No,10000104,Juego de revestimientos molino de bolas,1,2,Sí,2027-01-18,2027-01-18,0,75,ME Elecmetal,En almacén,96000.0
+B050,No,10000130,Perno de revestimiento molino de bolas,160,300,Sí,2027-01-18,2027-01-18,0,30,ME Elecmetal,En almacén,8800.0
+C020,No,10000101,Sello mecánico bomba de pulpa 6/4,2,3,No,2027-01-16,2027-01-28,12,45,Flowserve,Pedido retrasado,3700.0
+C040,No,10000113,Impulsor bomba de pulpa 350 MCR,1,2,Sí,2027-01-16,2027-01-16,0,55,Warman,En almacén,5400.0
+D020,No,10000105,Cóncavas chancadora primaria,1,2,No,2027-01-16,2027-01-28,12,70,Metso,Pedido retrasado,42000.0
+D030,No,10000106,Manto y bowl liner chancadora secundaria,1,1,Sí,2027-01-16,2027-01-16,0,60,Metso,En almacén,28500.0
+E020,No,10000107,Rotor y estator celda de flotación,4,4,Parcial,2027-01-16,2027-01-18,2,45,Outotec,Por recibir,31200.0
+E030,No,10000107,Rotor y estator celda de flotación,3,4,Parcial,2027-01-16,2027-01-18,2,45,Outotec,Por recibir,23400.0
+E050,No,10000133,Revestimiento cerámico celda flotación,12,40,Parcial,2027-01-18,2027-01-20,2,35,Outotec,Por recibir,4080.0
+F020,No,10000114,Tela filtrante filtro prensa,8,12,Sí,2027-01-16,2027-01-16,0,35,FLSmidth,En almacén,10000.0
+F020,No,10000115,Placa filtrante 1200 mm,10,10,Sí,2027-01-16,2027-01-16,0,40,FLSmidth,En almacén,9800.0
+G020,No,10000110,Variador de frecuencia 250 kW,1,0,Sí,2027-01-16,2027-01-16,0,120,ABB,En almacén,22000.0
+G030,No,10000117,Sensor de nivel radar,2,3,Sí,2027-01-16,2027-01-16,0,35,Endress+Hauser,En almacén,4200.0
+Z010,Sí,10000116,Sensor de vibración ATEX,2,5,Sí,2027-01-25,2027-01-25,0,30,SKF,En almacén,2900.0

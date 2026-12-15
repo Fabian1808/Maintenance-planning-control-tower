@@ -1,0 +1,8 @@
+﻿tplnr,pltxt,nivel,tplnr_superior,proceso,centro_coste,responsable
+PL01,Planta Concentradora,1,,Planta,,Gerencia de Planta
+PL01-CH,Chancado,2,PL01,Chancado,4110-CHAN,J. Quispe
+PL01-MO,Molienda,2,PL01,Molienda,4110-MOLI,M. Salazar
+PL01-FL,Flotación,2,PL01,Flotación,4110-FLOT,R. Cárdenas
+PL01-EF,Espesamiento y Filtrado,2,PL01,Espesamiento y Filtrado,4110-ESFI,L. Paredes
+PL01-SV,Servicios e Infraestructura,2,PL01,Servicios,4110-SERV,C. Rojas
+PL01-MN,Operaciones Mina,2,PL01,Mina,4110-MINA,P. Huamán

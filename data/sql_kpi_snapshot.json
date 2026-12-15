@@ -1,0 +1,296 @@
+{
+  "kpi": {
+    "fecha_corte": "2026-12-13",
+    "cumplimiento_anio_corte": 0.8017,
+    "meta_cumplimiento": 0.9,
+    "backlog_semanas_hombre": 4.47,
+    "meta_backlog_semanas": 4.0,
+    "top15_share_backlog_correctivo": 0.7518,
+    "pct_horas_prev_predictivas": 0.4258,
+    "ratio_prev_corr": 0.74,
+    "disponibilidad_flota": 0.989,
+    "mtbf_h": 1022.2,
+    "mttr_h": 11.34,
+    "equipos_bajo_meta_disponibilidad": 3,
+    "disponibilidad_repuestos_criticos_90d": 0.8857,
+    "meta_repuestos_criticos": 0.95,
+    "ordenes_backlog_bloqueadas_repuesto": 2,
+    "opex_real_ytd": 5494000.31,
+    "opex_presupuesto_ytd": 5351365.25,
+    "capex_real_ytd": 1872527.64,
+    "capex_presupuesto_ytd": 1716345.44
+  },
+  "conteos": {
+    "equipo": 60,
+    "aviso": 1513,
+    "orden": 4421,
+    "operaciones": 13323,
+    "reserva": 3696,
+    "programa_semanal": 3622,
+    "presupuesto": 222,
+    "parada_planta": 4,
+    "parada_actividad": 89,
+    "parada_material": 36,
+    "parada_recurso": 18,
+    "parada_riesgo": 18
+  },
+  "controles_calidad": {
+    "total": 42,
+    "cumple": 42,
+    "revisar": 0,
+    "detalle": [
+      {
+        "control": "01. Órdenes con equipo inexistente",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "02. Órdenes con ubicación técnica distinta a la del equipo",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "03. Órdenes con aviso inexistente",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "04. Avisos con equipo inexistente",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "05. Reservas con orden inexistente",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "06. Reservas con material inexistente",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "07. Programa semanal sin orden",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "08. Programa semanal con equipo distinto al de la orden",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "09. Planes de mantenimiento con equipo inexistente",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "10. Operaciones sin orden",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "11. Avisos con orden generada inexistente",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "12. Órdenes con fecha_fin_plan anterior a fecha_inicio_plan",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "13. Órdenes con fecha_fin_real anterior a fecha_inicio_real",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "14. Órdenes ejecutadas (TECO/CLSD) sin fecha_fin_real",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "15. Órdenes abiertas (CRTD/REL/PCNF/CNF) con fecha_fin_real",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "16. Órdenes abiertas que no están marcadas como backlog",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "17. Órdenes abiertas sin horas restantes",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "18. Órdenes cerradas con horas restantes",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "19. Órdenes con fecha real anterior a la fecha de creación",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "20. Órdenes con fechas posteriores a la fecha de corte",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "21. Órdenes OPEX con clase de orden CAPEX (PM04/PM05)",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "22. Órdenes CAPEX con clase de orden OPEX (PM01/PM02/PM03)",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "23. Correctivos marcados como programados en el programa semanal",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "24. Orden ejecutada con horas reales pero sin costo de mano de obra",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "25. Costo total distinto de la suma de componentes (tolerancia 0,05 USD)",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "26. Filas de programa con fecha_programada fuera de su semana",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "27. Programa ejecutado sin fecha de ejecución",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "28. Programa no ejecutado con fecha de ejecución",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "29. Programa no ejecutado sin causa de desviación",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "30. Órdenes del programa con estado distinto al de la tabla orden",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "31. Reserva con costo total distinto de cantidad × costo unitario (tol. 0,05 USD)",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "32. Reserva cubierta con porcentaje cubierto menor a 100 %",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "33. Reserva sin stock con porcentaje cubierto mayor a 0",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "34. Reserva cubierta cuya disponibilidad llega después de la fecha requerida",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "35. Material crítico con stock actual distinto del informado en reservas",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "36. Actividad de parada cuya duración no coincide con sus fechas",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "37. Actividad de parada que comienza antes que termine una predecesora",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "38. Actividad crítica con holgura mayor a 0,01 h",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "39. Materiales de parada con costo total distinto de cantidad × precio (tol. 0,05 USD)",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "40. Reservas de parada cuya actividad no existe",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "41. Riesgos con severidad distinta de probabilidad × impacto",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      },
+      {
+        "control": "42. Paradas planificadas con costo real informado",
+        "fallas": 0,
+        "esperado": "0",
+        "estado": "CUMPLE"
+      }
+    ]
+  }
+}

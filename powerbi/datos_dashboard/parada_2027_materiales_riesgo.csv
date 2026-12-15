@@ -1,0 +1,8 @@
+actividad_id,descripcion_material,disponible,estado_entrega,desfase_dias,costo_total_usd
+A055,Trommel SAG unidad,Parcial,En tránsito,3,48000.0
+A070,Juego de revestimientos molino SAG,Parcial,En tránsito,3,185000.0
+C020,Sello mecánico bomba de pulpa 6/4,No,Pedido retrasado,12,3700.0
+D020,Cóncavas chancadora primaria,No,Pedido retrasado,12,42000.0
+E020,Rotor y estator celda de flotación,Parcial,Por recibir,2,31200.0
+E030,Rotor y estator celda de flotación,Parcial,Por recibir,2,23400.0
+E050,Revestimiento cerámico celda flotación,Parcial,Por recibir,2,4080.0

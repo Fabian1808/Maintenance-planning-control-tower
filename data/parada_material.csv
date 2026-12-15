@@ -1,0 +1,37 @@
+﻿parada_id,actividad_id,matnr,descripcion_material,cantidad,meins,stock_actual,disponible,fecha_requerida,fecha_disponibilidad,lead_time_dias,proveedor,estado_entrega,observacion,precio_unitario_usd,costo_total_usd
+PAR-2026-01,A055,10000131,Trommel SAG unidad,1,UN,0,Sí,2026-05-05,2026-05-05,110,Metso,En almacén,Consumido durante la parada,48000.0,48000.0
+PAR-2026-01,A060,10000132,Sello de chumacera molino SAG,2,UN,2,Sí,2026-05-06,2026-05-06,50,Metso,En almacén,Consumido durante la parada,3600.0,7200.0
+PAR-2026-01,A070,10000103,Juego de revestimientos molino SAG,1,JGO,1,Sí,2026-05-07,2026-05-07,90,ME Elecmetal,En almacén,Consumido durante la parada,185000.0,185000.0
+PAR-2026-01,A070,10000129,Perno de revestimiento SAG,120,UN,240,Sí,2026-05-07,2026-05-07,30,ME Elecmetal,En almacén,Consumido durante la parada,85.0,10200.0
+PAR-2026-01,B050,10000104,Juego de revestimientos molino de bolas,1,JGO,2,Sí,2026-05-04,2026-05-04,75,ME Elecmetal,En almacén,Consumido durante la parada,96000.0,96000.0
+PAR-2026-01,B050,10000130,Perno de revestimiento molino de bolas,160,UN,300,Sí,2026-05-04,2026-05-04,30,ME Elecmetal,En almacén,Consumido durante la parada,55.0,8800.0
+PAR-2026-01,C020,10000101,Sello mecánico bomba de pulpa 6/4,2,UN,3,Sí,2026-05-02,2026-05-02,45,Flowserve,En almacén,Consumido durante la parada,1850.0,3700.0
+PAR-2026-01,C040,10000113,Impulsor bomba de pulpa 350 MCR,1,UN,2,Sí,2026-05-02,2026-05-02,55,Warman,En almacén,Consumido durante la parada,5400.0,5400.0
+PAR-2026-01,D020,10000105,Cóncavas chancadora primaria,1,JGO,2,Sí,2026-05-02,2026-05-02,70,Metso,En almacén,Consumido durante la parada,42000.0,42000.0
+PAR-2026-01,D030,10000106,Manto y bowl liner chancadora secundaria,1,JGO,1,Sí,2026-05-02,2026-05-02,60,Metso,En almacén,Consumido durante la parada,28500.0,28500.0
+PAR-2026-01,E020,10000107,Rotor y estator celda de flotación,4,JGO,4,Sí,2026-05-02,2026-05-02,45,Outotec,En almacén,Consumido durante la parada,7800.0,31200.0
+PAR-2026-01,E030,10000107,Rotor y estator celda de flotación,3,JGO,4,Sí,2026-05-02,2026-05-02,45,Outotec,En almacén,Consumido durante la parada,7800.0,23400.0
+PAR-2026-01,E050,10000133,Revestimiento cerámico celda flotación,12,M2,40,Sí,2026-05-04,2026-05-04,35,Outotec,En almacén,Consumido durante la parada,340.0,4080.0
+PAR-2026-01,F020,10000114,Tela filtrante filtro prensa,8,UN,12,Sí,2026-05-02,2026-05-02,35,FLSmidth,En almacén,Consumido durante la parada,1250.0,10000.0
+PAR-2026-01,F020,10000115,Placa filtrante 1200 mm,10,UN,10,Sí,2026-05-02,2026-05-02,40,FLSmidth,En almacén,Consumido durante la parada,980.0,9800.0
+PAR-2026-01,G020,10000110,Variador de frecuencia 250 kW,1,UN,0,Sí,2026-05-02,2026-05-02,120,ABB,En almacén,Consumido durante la parada,22000.0,22000.0
+PAR-2026-01,G030,10000117,Sensor de nivel radar,2,UN,3,Sí,2026-05-02,2026-05-02,35,Endress+Hauser,En almacén,Consumido durante la parada,2100.0,4200.0
+PAR-2026-01,Z010,10000116,Sensor de vibración ATEX,2,UN,5,Sí,2026-05-11,2026-05-11,30,SKF,En almacén,Consumido durante la parada,1450.0,2900.0
+PAR-2027-01,A055,10000131,Trommel SAG unidad,1,UN,0,Parcial,2027-01-19,2027-01-22,110,Metso,En tránsito,ETA posterior a la necesidad; riesgo sobre ruta crítica,48000.0,48000.0
+PAR-2027-01,A060,10000132,Sello de chumacera molino SAG,2,UN,2,Sí,2027-01-20,2027-01-20,50,Metso,En almacén,,3600.0,7200.0
+PAR-2027-01,A070,10000103,Juego de revestimientos molino SAG,1,JGO,1,Parcial,2027-01-21,2027-01-24,90,ME Elecmetal,En tránsito,ETA posterior a la necesidad; riesgo sobre ruta crítica,185000.0,185000.0
+PAR-2027-01,A070,10000129,Perno de revestimiento SAG,120,UN,240,Sí,2027-01-21,2027-01-21,30,ME Elecmetal,En almacén,,85.0,10200.0
+PAR-2027-01,B050,10000104,Juego de revestimientos molino de bolas,1,JGO,2,Sí,2027-01-18,2027-01-18,75,ME Elecmetal,En almacén,,96000.0,96000.0
+PAR-2027-01,B050,10000130,Perno de revestimiento molino de bolas,160,UN,300,Sí,2027-01-18,2027-01-18,30,ME Elecmetal,En almacén,,55.0,8800.0
+PAR-2027-01,C020,10000101,Sello mecánico bomba de pulpa 6/4,2,UN,3,No,2027-01-16,2027-01-28,45,Flowserve,Pedido retrasado,Sin stock; evaluar canibalización o compra urgente,1850.0,3700.0
+PAR-2027-01,C040,10000113,Impulsor bomba de pulpa 350 MCR,1,UN,2,Sí,2027-01-16,2027-01-16,55,Warman,En almacén,,5400.0,5400.0
+PAR-2027-01,D020,10000105,Cóncavas chancadora primaria,1,JGO,2,No,2027-01-16,2027-01-28,70,Metso,Pedido retrasado,Sin stock; evaluar canibalización o compra urgente,42000.0,42000.0
+PAR-2027-01,D030,10000106,Manto y bowl liner chancadora secundaria,1,JGO,1,Sí,2027-01-16,2027-01-16,60,Metso,En almacén,,28500.0,28500.0
+PAR-2027-01,E020,10000107,Rotor y estator celda de flotación,4,JGO,4,Parcial,2027-01-16,2027-01-18,45,Outotec,Por recibir,Cobertura parcial; priorizar celdas CE-FL-01 a 06,7800.0,31200.0
+PAR-2027-01,E030,10000107,Rotor y estator celda de flotación,3,JGO,4,Parcial,2027-01-16,2027-01-18,45,Outotec,Por recibir,Cobertura parcial; priorizar celdas CE-FL-01 a 06,7800.0,23400.0
+PAR-2027-01,E050,10000133,Revestimiento cerámico celda flotación,12,M2,40,Parcial,2027-01-18,2027-01-20,35,Outotec,Por recibir,Cobertura parcial; priorizar celdas CE-FL-01 a 06,340.0,4080.0
+PAR-2027-01,F020,10000114,Tela filtrante filtro prensa,8,UN,12,Sí,2027-01-16,2027-01-16,35,FLSmidth,En almacén,,1250.0,10000.0
+PAR-2027-01,F020,10000115,Placa filtrante 1200 mm,10,UN,10,Sí,2027-01-16,2027-01-16,40,FLSmidth,En almacén,,980.0,9800.0
+PAR-2027-01,G020,10000110,Variador de frecuencia 250 kW,1,UN,0,Sí,2027-01-16,2027-01-16,120,ABB,En almacén,,22000.0,22000.0
+PAR-2027-01,G030,10000117,Sensor de nivel radar,2,UN,3,Sí,2027-01-16,2027-01-16,35,Endress+Hauser,En almacén,,2100.0,4200.0
+PAR-2027-01,Z010,10000116,Sensor de vibración ATEX,2,UN,5,Sí,2027-01-25,2027-01-25,30,SKF,En almacén,,1450.0,2900.0

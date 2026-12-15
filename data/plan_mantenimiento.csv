@@ -1,0 +1,160 @@
+﻿warpl,equnr,pmtxt,estrategia,tipo_orden,intervalo_dias,horas_estandar,duracion_h,ultima_ejecucion,proxima_ejecucion,material_clave,activo
+20000001,100001,Inspección de cóncavas y holguras,Inspección,PM01,30,6.0,8.0,2024-12-29,2025-01-28,,S
+20000002,100001,Lubricación de sistema hidráulico,Lubricación,PM01,30,3.0,4.0,2024-12-20,2025-01-19,10000121,S
+20000003,100001,Análisis de vibraciones y termografía,Predictivo,PM03,30,4.0,6.0,2024-12-08,2025-01-07,10000116,S
+20000004,100002,Inspección de cóncavas y holguras,Inspección,PM01,30,6.0,8.0,2024-12-09,2025-01-08,,S
+20000005,100002,Lubricación de sistema hidráulico,Lubricación,PM01,30,3.0,4.0,2024-12-09,2025-01-08,10000121,S
+20000006,100002,Análisis de vibraciones y termografía,Predictivo,PM03,30,4.0,6.0,2024-12-24,2025-01-23,10000116,S
+20000007,100003,Inspección de cóncavas y holguras,Inspección,PM01,30,6.0,8.0,2024-12-19,2025-01-18,,S
+20000008,100003,Lubricación de sistema hidráulico,Lubricación,PM01,30,3.0,4.0,2024-12-22,2025-01-21,10000121,S
+20000009,100003,Análisis de vibraciones y termografía,Predictivo,PM03,30,4.0,6.0,2024-12-13,2025-01-12,10000116,S
+20000010,100004,"Inspección de polines, tensor y alineación",Inspección,PM01,15,3.0,4.0,2024-12-20,2025-01-04,,S
+20000011,100004,Revisión de empalmes y limpieza,Inspección,PM01,30,4.0,5.0,2024-12-15,2025-01-14,,S
+20000012,100005,"Inspección de polines, tensor y alineación",Inspección,PM01,15,3.0,4.0,2024-12-24,2025-01-08,,S
+20000013,100005,Revisión de empalmes y limpieza,Inspección,PM01,30,4.0,5.0,2024-12-09,2025-01-08,,S
+20000014,100006,Inspección de rodamientos y correas,Inspección,PM01,30,3.0,4.0,2024-12-16,2025-01-15,,S
+20000015,100006,Análisis de vibraciones,Predictivo,PM03,90,3.0,4.0,2024-11-24,2025-02-22,10000116,S
+20000016,100007,Inspección de revestimientos y trommel,Inspección,PM01,30,8.0,10.0,2024-12-21,2025-01-20,,S
+20000017,100007,Lubricación y análisis de aceite de chumaceras,Lubricación,PM01,15,5.0,6.0,2024-12-29,2025-01-13,10000120,S
+20000018,100007,Cambio de revestimientos (reline),Cambio,PM01,180,120.0,132.0,2024-07-28,2025-01-24,10000103,S
+20000019,100007,Análisis de vibraciones y termografía,Predictivo,PM03,30,6.0,8.0,2024-12-04,2025-01-03,10000116,S
+20000020,100008,Inspección de revestimientos y pernos,Inspección,PM01,30,6.0,8.0,2024-12-05,2025-01-04,,S
+20000021,100008,Lubricación de piñón y corona,Lubricación,PM01,15,4.0,5.0,2024-12-19,2025-01-03,10000120,S
+20000022,100008,Cambio de revestimientos,Cambio,PM01,240,72.0,80.0,2024-12-14,2025-08-11,10000104,S
+20000023,100008,Análisis de vibraciones,Predictivo,PM03,30,4.0,6.0,2024-12-18,2025-01-17,10000116,S
+20000024,100009,Inspección de revestimientos y pernos,Inspección,PM01,30,6.0,8.0,2024-12-23,2025-01-22,,S
+20000025,100009,Lubricación de piñón y corona,Lubricación,PM01,15,4.0,5.0,2024-12-24,2025-01-08,10000120,S
+20000026,100009,Cambio de revestimientos,Cambio,PM01,240,72.0,80.0,2024-10-01,2025-05-29,10000104,S
+20000027,100009,Análisis de vibraciones,Predictivo,PM03,30,4.0,6.0,2024-12-19,2025-01-18,10000116,S
+20000028,100010,"Inspección de sellos, vibración y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-17,2025-01-16,,S
+20000029,100010,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-28,2025-01-27,10000122,S
+20000030,100010,Análisis de vibraciones,Predictivo,PM03,30,3.0,4.0,2024-12-24,2025-01-23,10000116,S
+20000031,100011,"Inspección de sellos, vibración y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-22,2025-01-21,,N
+20000032,100011,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-06,2025-01-05,10000122,S
+20000033,100011,Análisis de vibraciones,Predictivo,PM03,30,3.0,4.0,2024-12-26,2025-01-25,10000116,S
+20000034,100012,"Inspección de sellos, vibración y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-09,2025-01-08,,S
+20000035,100012,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-28,2025-01-27,10000122,S
+20000036,100012,Análisis de vibraciones,Predictivo,PM03,30,3.0,4.0,2024-12-19,2025-01-18,10000116,S
+20000037,100013,"Inspección de sellos, vibración y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-23,2025-01-22,,S
+20000038,100013,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-26,2025-01-25,10000122,S
+20000039,100013,Análisis de vibraciones,Predictivo,PM03,30,3.0,4.0,2024-12-10,2025-01-09,10000116,S
+20000040,100014,"Inspección de sellos, vibración y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-17,2025-01-16,,S
+20000041,100014,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-12,2025-01-11,10000122,S
+20000042,100014,Análisis de vibraciones,Predictivo,PM03,30,3.0,4.0,2024-12-24,2025-01-23,10000116,S
+20000043,100015,"Inspección de sellos, vibración y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-31,2025-01-30,,S
+20000044,100015,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-23,2025-01-22,10000122,S
+20000045,100015,Análisis de vibraciones,Predictivo,PM03,30,3.0,4.0,2024-12-13,2025-01-12,10000116,S
+20000046,100016,Inspección de rodamientos y correas,Inspección,PM01,30,3.0,4.0,2024-12-15,2025-01-14,,S
+20000047,100016,Análisis de vibraciones,Predictivo,PM03,90,3.0,4.0,2024-11-12,2025-02-10,10000116,S
+20000048,100017,Inspección de rodamientos y correas,Inspección,PM01,30,3.0,4.0,2024-12-23,2025-01-22,,S
+20000049,100017,Análisis de vibraciones,Predictivo,PM03,90,3.0,4.0,2024-11-16,2025-02-14,10000116,S
+20000050,100018,"Inspección de polines, tensor y alineación",Inspección,PM01,15,3.0,4.0,2024-12-26,2025-01-10,,S
+20000051,100018,Revisión de empalmes y limpieza,Inspección,PM01,30,4.0,5.0,2024-12-21,2025-01-20,,S
+20000052,100019,"Inspección de rotor, estator y nivel",Inspección,PM01,30,3.0,4.0,2024-12-09,2025-01-08,,S
+20000053,100019,Lubricación de accionamiento,Lubricación,PM01,30,2.0,2.5,2024-12-26,2025-01-25,10000122,S
+20000054,100019,Medición de aislamiento y vibración,Predictivo,PM03,90,3.0,4.0,2024-12-12,2025-03-12,10000116,S
+20000055,100020,"Inspección de rotor, estator y nivel",Inspección,PM01,30,3.0,4.0,2024-12-06,2025-01-05,,S
+20000056,100020,Lubricación de accionamiento,Lubricación,PM01,30,2.0,2.5,2024-12-08,2025-01-07,10000122,S
+20000057,100020,Medición de aislamiento y vibración,Predictivo,PM03,90,3.0,4.0,2024-10-13,2025-01-11,10000116,S
+20000058,100021,"Inspección de rotor, estator y nivel",Inspección,PM01,30,3.0,4.0,2024-12-28,2025-01-27,,S
+20000059,100021,Lubricación de accionamiento,Lubricación,PM01,30,2.0,2.5,2024-12-21,2025-01-20,10000122,S
+20000060,100021,Medición de aislamiento y vibración,Predictivo,PM03,90,3.0,4.0,2024-11-27,2025-02-25,10000116,S
+20000061,100022,"Inspección de rotor, estator y nivel",Inspección,PM01,30,3.0,4.0,2024-12-21,2025-01-20,,S
+20000062,100022,Lubricación de accionamiento,Lubricación,PM01,30,2.0,2.5,2024-12-05,2025-01-04,10000122,S
+20000063,100022,Medición de aislamiento y vibración,Predictivo,PM03,90,3.0,4.0,2024-10-17,2025-01-15,10000116,S
+20000064,100023,"Inspección de rotor, estator y nivel",Inspección,PM01,30,3.0,4.0,2024-12-08,2025-01-07,,S
+20000065,100023,Lubricación de accionamiento,Lubricación,PM01,30,2.0,2.5,2024-12-23,2025-01-22,10000122,S
+20000066,100023,Medición de aislamiento y vibración,Predictivo,PM03,90,3.0,4.0,2024-12-18,2025-03-18,10000116,S
+20000067,100024,"Inspección de rotor, estator y nivel",Inspección,PM01,30,3.0,4.0,2024-12-08,2025-01-07,,S
+20000068,100024,Lubricación de accionamiento,Lubricación,PM01,30,2.0,2.5,2024-12-10,2025-01-09,10000122,S
+20000069,100024,Medición de aislamiento y vibración,Predictivo,PM03,90,3.0,4.0,2024-10-07,2025-01-05,10000116,S
+20000070,100025,"Inspección de rotor, estator y nivel",Inspección,PM01,30,3.0,4.0,2024-12-06,2025-01-05,,S
+20000071,100025,Lubricación de accionamiento,Lubricación,PM01,30,2.0,2.5,2024-12-29,2025-01-28,10000122,S
+20000072,100025,Medición de aislamiento y vibración,Predictivo,PM03,90,3.0,4.0,2024-12-22,2025-03-22,10000116,S
+20000073,100026,"Inspección de rotor, estator y nivel",Inspección,PM01,30,3.0,4.0,2024-12-27,2025-01-26,,S
+20000074,100026,Lubricación de accionamiento,Lubricación,PM01,30,2.0,2.5,2024-12-05,2025-01-04,10000122,S
+20000075,100026,Medición de aislamiento y vibración,Predictivo,PM03,90,3.0,4.0,2024-12-19,2025-03-19,10000116,S
+20000076,100027,"Inspección de rotor, estator y nivel",Inspección,PM01,30,3.0,4.0,2024-12-10,2025-01-09,,S
+20000077,100027,Lubricación de accionamiento,Lubricación,PM01,30,2.0,2.5,2024-12-07,2025-01-06,10000122,N
+20000078,100027,Medición de aislamiento y vibración,Predictivo,PM03,90,3.0,4.0,2024-11-11,2025-02-09,10000116,S
+20000079,100028,"Inspección de rotor, estator y nivel",Inspección,PM01,30,3.0,4.0,2024-12-20,2025-01-19,,S
+20000080,100028,Lubricación de accionamiento,Lubricación,PM01,30,2.0,2.5,2024-12-18,2025-01-17,10000122,N
+20000081,100028,Medición de aislamiento y vibración,Predictivo,PM03,90,3.0,4.0,2024-12-12,2025-03-12,10000116,S
+20000082,100029,"Inspección de rotor, estator y nivel",Inspección,PM01,30,3.0,4.0,2024-12-15,2025-01-14,,S
+20000083,100029,Lubricación de accionamiento,Lubricación,PM01,30,2.0,2.5,2024-12-29,2025-01-28,10000122,S
+20000084,100029,Medición de aislamiento y vibración,Predictivo,PM03,90,3.0,4.0,2024-12-02,2025-03-02,10000116,S
+20000085,100030,"Inspección de rotor, estator y nivel",Inspección,PM01,30,3.0,4.0,2024-12-28,2025-01-27,,S
+20000086,100030,Lubricación de accionamiento,Lubricación,PM01,30,2.0,2.5,2024-12-12,2025-01-11,10000122,S
+20000087,100030,Medición de aislamiento y vibración,Predictivo,PM03,90,3.0,4.0,2024-10-30,2025-01-28,10000116,S
+20000088,100031,"Inspección de sellos, vibración y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-26,2025-01-25,,S
+20000089,100031,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-19,2025-01-18,10000122,S
+20000090,100031,Análisis de vibraciones,Predictivo,PM03,30,3.0,4.0,2024-12-27,2025-01-26,10000116,N
+20000091,100032,"Inspección de sellos, vibración y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-20,2025-01-19,,S
+20000092,100032,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-19,2025-01-18,10000122,S
+20000093,100032,Análisis de vibraciones,Predictivo,PM03,30,3.0,4.0,2024-12-25,2025-01-24,10000116,S
+20000094,100033,"Inspección de sellos, vibración y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-20,2025-01-19,,S
+20000095,100033,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-11,2025-01-10,10000122,S
+20000096,100033,Análisis de vibraciones,Predictivo,PM03,30,3.0,4.0,2024-12-19,2025-01-18,10000116,S
+20000097,100034,"Inspección de sellos, vibración y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-06,2025-01-05,,S
+20000098,100034,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-09,2025-01-08,10000122,S
+20000099,100034,Análisis de vibraciones,Predictivo,PM03,30,3.0,4.0,2024-12-15,2025-01-14,10000116,S
+20000100,100035,"Inspección de sellos, vibración y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-30,2025-01-29,,S
+20000101,100035,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-05,2025-01-04,10000122,S
+20000102,100035,Análisis de vibraciones,Predictivo,PM03,30,3.0,4.0,2024-12-04,2025-01-03,10000116,S
+20000103,100036,Inspección de rodamientos y correas,Inspección,PM01,30,3.0,4.0,2024-12-12,2025-01-11,,S
+20000104,100036,Análisis de vibraciones,Predictivo,PM03,90,3.0,4.0,2024-10-21,2025-01-19,10000116,S
+20000105,100037,Inspección de rodamientos y correas,Inspección,PM01,30,3.0,4.0,2024-12-25,2025-01-24,,S
+20000106,100037,Análisis de vibraciones,Predictivo,PM03,90,3.0,4.0,2024-10-27,2025-01-25,10000116,S
+20000107,100038,Inspección de rastrillo y transmisión,Inspección,PM01,30,4.0,5.0,2024-12-06,2025-01-05,,S
+20000108,100038,Lubricación general,Lubricación,PM01,30,2.0,2.5,2024-12-18,2025-01-17,10000122,S
+20000109,100039,Inspección de rastrillo y transmisión,Inspección,PM01,30,4.0,5.0,2024-12-28,2025-01-27,,S
+20000110,100039,Lubricación general,Lubricación,PM01,30,2.0,2.5,2024-12-09,2025-01-08,10000122,N
+20000111,100040,"Inspección de telas, placas e hidráulica",Inspección,PM01,15,4.0,5.0,2024-12-25,2025-01-09,,S
+20000112,100040,Lavado y prueba de presión,Inspección,PM01,30,3.0,4.0,2024-12-11,2025-01-10,,S
+20000113,100041,"Inspección de telas, placas e hidráulica",Inspección,PM01,15,4.0,5.0,2024-12-27,2025-01-11,,S
+20000114,100041,Lavado y prueba de presión,Inspección,PM01,30,3.0,4.0,2024-12-24,2025-01-23,,S
+20000115,100042,"Inspección de telas, placas e hidráulica",Inspección,PM01,15,4.0,5.0,2024-12-19,2025-01-03,,N
+20000116,100042,Lavado y prueba de presión,Inspección,PM01,30,3.0,4.0,2024-12-20,2025-01-19,,S
+20000117,100043,"Inspección de polines, tensor y alineación",Inspección,PM01,15,3.0,4.0,2024-12-24,2025-01-08,,S
+20000118,100043,Revisión de empalmes y limpieza,Inspección,PM01,30,4.0,5.0,2024-12-16,2025-01-15,,S
+20000119,100044,Inspección de rodamientos y correas,Inspección,PM01,30,3.0,4.0,2024-12-14,2025-01-13,,S
+20000120,100044,Análisis de vibraciones,Predictivo,PM03,90,3.0,4.0,2024-11-15,2025-02-13,10000116,S
+20000121,100045,Inspección de sellos y alineamiento,Inspección,PM01,30,3.0,4.0,2024-12-17,2025-01-16,,S
+20000122,100045,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-06,2025-01-05,10000122,S
+20000123,100046,Inspección de sellos y alineamiento,Inspección,PM01,30,3.0,4.0,2024-12-18,2025-01-17,,S
+20000124,100046,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-13,2025-01-12,10000122,S
+20000125,100047,Inspección de sellos y alineamiento,Inspección,PM01,30,3.0,4.0,2024-12-24,2025-01-23,,S
+20000126,100047,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-09,2025-01-08,10000122,S
+20000127,100048,Inspección de sellos y alineamiento,Inspección,PM01,30,3.0,4.0,2024-12-17,2025-01-16,,S
+20000128,100048,Lubricación de rodamientos,Lubricación,PM01,30,2.0,2.5,2024-12-23,2025-01-22,10000122,S
+20000129,100049,"Inspección de filtros, correas y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-16,2025-01-15,,S
+20000130,100049,Análisis de aceite y vibración,Predictivo,PM03,90,3.0,4.0,2024-10-24,2025-01-22,10000116,S
+20000131,100050,"Inspección de filtros, correas y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-25,2025-01-24,,S
+20000132,100050,Análisis de aceite y vibración,Predictivo,PM03,90,3.0,4.0,2024-10-23,2025-01-21,10000116,S
+20000133,100051,"Inspección de filtros, correas y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-19,2025-01-18,,S
+20000134,100051,Análisis de aceite y vibración,Predictivo,PM03,90,3.0,4.0,2024-12-25,2025-03-25,10000116,S
+20000135,100052,"Inspección de filtros, correas y temperatura",Inspección,PM01,30,4.0,5.0,2024-12-06,2025-01-05,,S
+20000136,100052,Análisis de aceite y vibración,Predictivo,PM03,90,3.0,4.0,2024-10-05,2025-01-03,10000116,S
+20000137,100053,"Inspección de polines, tensor y alineación",Inspección,PM01,15,3.0,4.0,2024-12-28,2025-01-12,,S
+20000138,100053,Revisión de empalmes y limpieza,Inspección,PM01,30,4.0,5.0,2024-12-20,2025-01-19,,S
+20000139,100054,Inspección hidráulica y de neumáticos,Inspección,PM01,15,4.0,5.0,2024-12-23,2025-01-07,,S
+20000140,100054,Servicio de motor y cambio de aceite,Cambio,PM01,30,5.0,6.0,2024-12-30,2025-01-29,10000123,S
+20000141,100054,Análisis de aceite y diagnóstico,Predictivo,PM03,30,2.0,2.5,2024-12-16,2025-01-15,10000124,S
+20000142,100055,Inspección hidráulica y de neumáticos,Inspección,PM01,15,4.0,5.0,2024-12-30,2025-01-14,,S
+20000143,100055,Servicio de motor y cambio de aceite,Cambio,PM01,30,5.0,6.0,2024-12-09,2025-01-08,10000123,S
+20000144,100055,Análisis de aceite y diagnóstico,Predictivo,PM03,30,2.0,2.5,2024-12-07,2025-01-06,10000124,S
+20000145,100056,Inspección hidráulica y de neumáticos,Inspección,PM01,15,4.0,5.0,2024-12-27,2025-01-11,,S
+20000146,100056,Servicio de motor y cambio de aceite,Cambio,PM01,30,5.0,6.0,2024-12-30,2025-01-29,10000123,S
+20000147,100056,Análisis de aceite y diagnóstico,Predictivo,PM03,30,2.0,2.5,2024-12-27,2025-01-26,10000124,S
+20000148,100057,Inspección hidráulica y de neumáticos,Inspección,PM01,15,4.0,5.0,2024-12-20,2025-01-04,,S
+20000149,100057,Servicio de motor y cambio de aceite,Cambio,PM01,30,5.0,6.0,2024-12-16,2025-01-15,10000123,S
+20000150,100057,Análisis de aceite y diagnóstico,Predictivo,PM03,30,2.0,2.5,2024-12-29,2025-01-28,10000124,S
+20000151,100058,Inspección hidráulica y de avance,Inspección,PM01,15,5.0,6.0,2024-12-28,2025-01-12,,S
+20000152,100058,Servicio de motor y lubricación,Cambio,PM01,30,5.0,6.0,2024-12-29,2025-01-28,10000123,S
+20000153,100058,Análisis de aceite y diagnóstico,Predictivo,PM03,30,2.0,2.5,2024-12-24,2025-01-23,10000124,S
+20000154,100059,Inspección hidráulica y de avance,Inspección,PM01,15,5.0,6.0,2024-12-24,2025-01-08,,S
+20000155,100059,Servicio de motor y lubricación,Cambio,PM01,30,5.0,6.0,2024-12-19,2025-01-18,10000123,S
+20000156,100059,Análisis de aceite y diagnóstico,Predictivo,PM03,30,2.0,2.5,2024-12-06,2025-01-05,10000124,S
+20000157,100060,Inspección hidráulica y de avance,Inspección,PM01,15,5.0,6.0,2024-12-24,2025-01-08,,S
+20000158,100060,Servicio de motor y lubricación,Cambio,PM01,30,5.0,6.0,2024-12-27,2025-01-26,10000123,S
+20000159,100060,Análisis de aceite y diagnóstico,Predictivo,PM03,30,2.0,2.5,2024-12-13,2025-01-12,10000124,S

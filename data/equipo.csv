@@ -1,0 +1,61 @@
+﻿equnr,codigo,denominacion,tipo_equipo,eqart,ubicacion_tecnica,centro_coste,criticidad,fabricante,modelo,fecha_puesta_marcha,potencia_kw,horas_operacion_anual,estado
+100001,CH-PR-01,Chancadora CH-PR-01,Chancadora,CHAN,PL01-CH,4110-CHAN,A,Metso,C160,2013-06-01,315,7200,Activo
+100002,CH-SE-01,Chancadora CH-SE-01,Chancadora,CHAN,PL01-CH,4110-CHAN,A,Metso,HP500,2014-06-01,315,7200,Activo
+100003,CH-TE-01,Chancadora CH-TE-01,Chancadora,CHAN,PL01-CH,4110-CHAN,B,Sandvik,CH660,2016-06-01,250,6900,Activo
+100004,FA-01,Faja transportadora FA-01,Faja transportadora,FAJA,PL01-CH,4110-CHAN,B,Continental,ST-1600,2013-06-01,75,6800,Activo
+100005,FA-02,Faja transportadora FA-02,Faja transportadora,FAJA,PL01-CH,4110-CHAN,C,Continental,ST-1200,2015-06-01,55,6600,Activo
+100006,VE-01,Ventilador VE-01,Ventilador,VENT,PL01-CH,4110-CHAN,C,Howden,VX-900,2014-06-01,90,7000,Activo
+100007,MI-SA-01,Molino SAG MI-SA-01,Molino SAG,MOLI,PL01-MO,4110-MOLI,A,Metso,8.5 x 5.4 m,2012-06-01,8500,8000,Activo
+100008,MI-BO-01,Molino de bolas MI-BO-01,Molino de bolas,MOLI,PL01-MO,4110-MOLI,A,Metso,6.1 x 8.2 m,2012-06-01,4200,7900,Activo
+100009,MI-BO-02,Molino de bolas MI-BO-02,Molino de bolas,MOLI,PL01-MO,4110-MOLI,A,Metso,6.1 x 8.2 m,2013-06-01,4200,7900,Activo
+100010,BA-PU-01,Bomba de pulpa BA-PU-01,Bomba de pulpa,BOMB,PL01-MO,4110-MOLI,A,Warman,450 MCR,2015-06-01,450,7600,Activo
+100011,BA-PU-02,Bomba de pulpa BA-PU-02,Bomba de pulpa,BOMB,PL01-MO,4110-MOLI,A,Warman,450 MCR,2015-06-01,450,7600,Activo
+100012,BA-PU-03,Bomba de pulpa BA-PU-03,Bomba de pulpa,BOMB,PL01-MO,4110-MOLI,B,Warman,350 MCR,2016-06-01,315,7500,Activo
+100013,BA-PU-04,Bomba de pulpa BA-PU-04,Bomba de pulpa,BOMB,PL01-MO,4110-MOLI,B,Warman,350 MCR,2016-06-01,315,7500,Activo
+100014,BA-PU-05,Bomba de pulpa BA-PU-05,Bomba de pulpa,BOMB,PL01-MO,4110-MOLI,A,Warman,450 MCR,2017-06-01,450,7600,Activo
+100015,BA-PU-06,Bomba de pulpa BA-PU-06,Bomba de pulpa,BOMB,PL01-MO,4110-MOLI,C,Warman,250 MCR,2018-06-01,200,7200,Activo
+100016,VE-02,Ventilador VE-02,Ventilador,VENT,PL01-MO,4110-MOLI,B,Howden,VX-1200,2013-06-01,160,7400,Activo
+100017,VE-03,Ventilador VE-03,Ventilador,VENT,PL01-MO,4110-MOLI,C,Howden,VX-800,2016-06-01,75,7200,Activo
+100018,FA-03,Faja transportadora FA-03,Faja transportadora,FAJA,PL01-MO,4110-MOLI,C,Continental,ST-1000,2017-06-01,45,6500,Activo
+100019,CE-FL-01,Celda de flotación CE-FL-01,Celda de flotación,FLOT,PL01-FL,4110-FLOT,B,Outotec,OK-160,2014-06-01,160,7800,Activo
+100020,CE-FL-02,Celda de flotación CE-FL-02,Celda de flotación,FLOT,PL01-FL,4110-FLOT,B,Outotec,OK-160,2014-06-01,160,7800,Activo
+100021,CE-FL-03,Celda de flotación CE-FL-03,Celda de flotación,FLOT,PL01-FL,4110-FLOT,B,Outotec,OK-160,2014-06-01,160,7800,Activo
+100022,CE-FL-04,Celda de flotación CE-FL-04,Celda de flotación,FLOT,PL01-FL,4110-FLOT,A,Outotec,OK-160,2014-06-01,160,7800,Activo
+100023,CE-FL-05,Celda de flotación CE-FL-05,Celda de flotación,FLOT,PL01-FL,4110-FLOT,B,Outotec,OK-160,2015-06-01,160,7800,Activo
+100024,CE-FL-06,Celda de flotación CE-FL-06,Celda de flotación,FLOT,PL01-FL,4110-FLOT,B,Outotec,OK-160,2015-06-01,160,7800,Activo
+100025,CE-FL-07,Celda de flotación CE-FL-07,Celda de flotación,FLOT,PL01-FL,4110-FLOT,B,Outotec,OK-300,2016-06-01,250,7800,Activo
+100026,CE-FL-08,Celda de flotación CE-FL-08,Celda de flotación,FLOT,PL01-FL,4110-FLOT,B,Outotec,OK-300,2016-06-01,250,7800,Activo
+100027,CE-FL-09,Celda de flotación CE-FL-09,Celda de flotación,FLOT,PL01-FL,4110-FLOT,C,Outotec,OK-300,2016-06-01,250,7800,Activo
+100028,CE-FL-10,Celda de flotación CE-FL-10,Celda de flotación,FLOT,PL01-FL,4110-FLOT,C,Outotec,OK-300,2017-06-01,250,7800,Activo
+100029,CE-FL-11,Celda de flotación CE-FL-11,Celda de flotación,FLOT,PL01-FL,4110-FLOT,C,Outotec,OK-100,2017-06-01,110,7500,Activo
+100030,CE-FL-12,Celda de flotación CE-FL-12,Celda de flotación,FLOT,PL01-FL,4110-FLOT,C,Outotec,OK-100,2018-06-01,110,7500,Activo
+100031,BA-PU-07,Bomba de pulpa BA-PU-07,Bomba de pulpa,BOMB,PL01-FL,4110-FLOT,B,Warman,300 MCR,2015-06-01,250,7400,Activo
+100032,BA-PU-08,Bomba de pulpa BA-PU-08,Bomba de pulpa,BOMB,PL01-FL,4110-FLOT,B,Warman,300 MCR,2016-06-01,250,7400,Activo
+100033,BA-PU-09,Bomba de pulpa BA-PU-09,Bomba de pulpa,BOMB,PL01-FL,4110-FLOT,A,Warman,300 MCR,2016-06-01,250,7600,Activo
+100034,BA-PU-10,Bomba de pulpa BA-PU-10,Bomba de pulpa,BOMB,PL01-FL,4110-FLOT,C,Warman,200 MCR,2018-06-01,160,7200,Activo
+100035,BA-PU-11,Bomba de pulpa BA-PU-11,Bomba de pulpa,BOMB,PL01-FL,4110-FLOT,C,Warman,200 MCR,2019-06-01,160,7200,Activo
+100036,VE-04,Ventilador VE-04,Ventilador,VENT,PL01-FL,4110-FLOT,C,Howden,VX-800,2015-06-01,75,7300,Activo
+100037,VE-05,Ventilador VE-05,Ventilador,VENT,PL01-FL,4110-FLOT,B,Howden,VX-900,2016-06-01,90,7400,Activo
+100038,ES-01,Espesador ES-01,Espesador,ESPE,PL01-EF,4110-ESFI,A,FLSmidth,38 m,2012-06-01,110,7700,Activo
+100039,ES-02,Espesador ES-02,Espesador,ESPE,PL01-EF,4110-ESFI,B,FLSmidth,30 m,2013-06-01,90,7600,Activo
+100040,FI-01,Filtro FI-01,Filtro,FILT,PL01-EF,4110-ESFI,B,FLSmidth,AFP-48,2013-06-01,160,7400,Activo
+100041,FI-02,Filtro FI-02,Filtro,FILT,PL01-EF,4110-ESFI,A,FLSmidth,AFP-48,2014-06-01,160,7400,Activo
+100042,FI-03,Filtro FI-03,Filtro,FILT,PL01-EF,4110-ESFI,C,FLSmidth,AFP-36,2016-06-01,132,7200,Activo
+100043,FA-04,Faja transportadora FA-04,Faja transportadora,FAJA,PL01-EF,4110-ESFI,C,Continental,ST-800,2017-06-01,37,6400,Activo
+100044,VE-06,Ventilador VE-06,Ventilador,VENT,PL01-EF,4110-ESFI,C,Howden,VX-600,2018-06-01,45,7000,Activo
+100045,BA-AG-01,Bomba de agua BA-AG-01,Bomba de agua,BOMB,PL01-SV,4110-SERV,B,Grundfos,NK 150,2014-06-01,110,6200,Activo
+100046,BA-AG-02,Bomba de agua BA-AG-02,Bomba de agua,BOMB,PL01-SV,4110-SERV,B,Grundfos,NK 150,2015-06-01,110,6200,Activo
+100047,BA-AG-03,Bomba de agua BA-AG-03,Bomba de agua,BOMB,PL01-SV,4110-SERV,C,Grundfos,NK 100,2016-06-01,75,6000,Activo
+100048,BA-AG-04,Bomba de agua BA-AG-04,Bomba de agua,BOMB,PL01-SV,4110-SERV,C,Grundfos,NK 100,2018-06-01,75,6000,Activo
+100049,CO-01,Compresor CO-01,Compresor,SERV,PL01-SV,4110-SERV,B,Atlas Copco,GA-160,2014-06-01,160,7200,Activo
+100050,CO-02,Compresor CO-02,Compresor,SERV,PL01-SV,4110-SERV,B,Atlas Copco,GA-160,2015-06-01,160,7200,Activo
+100051,CO-03,Compresor CO-03,Compresor,SERV,PL01-SV,4110-SERV,C,Atlas Copco,GA-110,2016-06-01,110,7000,Activo
+100052,CO-04,Compresor CO-04,Compresor,SERV,PL01-SV,4110-SERV,C,Atlas Copco,GA-110,2018-06-01,110,7000,Activo
+100053,FA-05,Faja transportadora FA-05,Faja transportadora,FAJA,PL01-SV,4110-SERV,C,Continental,ST-800,2019-06-01,37,6200,Activo
+100054,SC-01,Scoop SC-01,Scoop,MOVI,PL01-MN,4110-MINA,B,Sandvik,LH-514,2017-06-01,250,5200,Activo
+100055,SC-02,Scoop SC-02,Scoop,MOVI,PL01-MN,4110-MINA,A,Sandvik,LH-514,2017-06-01,250,5200,Activo
+100056,SC-03,Scoop SC-03,Scoop,MOVI,PL01-MN,4110-MINA,B,Sandvik,LH-517,2018-06-01,315,5300,Activo
+100057,SC-04,Scoop SC-04,Scoop,MOVI,PL01-MN,4110-MINA,C,Sandvik,LH-410,2019-06-01,180,5000,Activo
+100058,JU-01,Jumbo JU-01,Jumbo,MOVI,PL01-MN,4110-MINA,A,Epiroc,Boomer E2,2016-06-01,90,4800,Activo
+100059,JU-02,Jumbo JU-02,Jumbo,MOVI,PL01-MN,4110-MINA,B,Epiroc,Boomer E2,2017-06-01,90,4800,Activo
+100060,JU-03,Jumbo JU-03,Jumbo,MOVI,PL01-MN,4110-MINA,C,Epiroc,Boomer S2,2019-06-01,75,4600,Activo

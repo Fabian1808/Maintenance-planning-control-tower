@@ -1,0 +1,791 @@
+{
+ "id": 0,
+ "resourcePackages": [
+  {
+   "resourcePackage": {
+    "name": "SharedResources",
+    "type": 2,
+    "items": [
+     {
+      "type": 202,
+      "path": "BaseThemes/CY24SU02.json",
+      "name": "CY24SU02"
+     }
+    ],
+    "disabled": false
+   }
+  }
+ ],
+ "sections": [
+  {
+   "id": 0,
+   "name": "resumen",
+   "displayName": "1 · Resumen ejecutivo",
+   "filters": "[]",
+   "ordinal": 0,
+   "visualContainers": [
+    {
+     "x": 24,
+     "y": 12,
+     "z": 0,
+     "width": 1100,
+     "height": 34,
+     "config": "{\"name\":\"resumen_titulo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":12,\"z\":0,\"width\":1100,\"height\":34}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"1 · Resumen ejecutivo\",\"textStyle\":{\"fontSize\":\"22pt\",\"fontWeight\":\"bold\",\"color\":\"#0B4F6C\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 46,
+     "z": 0,
+     "width": 1180,
+     "height": 20,
+     "config": "{\"name\":\"resumen_subtitulo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":46,\"z\":0,\"width\":1180,\"height\":20}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Lectura gerencial: cumplimiento, backlog, confiabilidad, repuestos y presupuesto a la fecha de corte.\",\"textStyle\":{\"fontSize\":\"10pt\",\"fontWeight\":\"normal\",\"color\":\"#5B6770\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"resumen_card_0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Cumplimiento Programa\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Cumplimiento Programa\"},\"Name\":\"kpi.Cumplimiento Programa\",\"NativeReferenceName\":\"Cumplimiento Programa\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#0B4F6C\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'CUMPLIMIENTO PROGRAMA 2026'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 328,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"resumen_card_1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":328,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Backlog Semanas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Backlog Semanas\"},\"Name\":\"kpi.Backlog Semanas\",\"NativeReferenceName\":\"Backlog Semanas\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#C0392B\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'BACKLOG TOTAL'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 632,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"resumen_card_2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":632,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Bad Actors Share\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Bad Actors Share\"},\"Name\":\"kpi.Bad Actors Share\",\"NativeReferenceName\":\"Bad Actors Share\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#E3A008\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'CONCENTRACIÓN BAD ACTORS'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 936,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"resumen_card_3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":936,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Disponibilidad Flota\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Disponibilidad Flota\"},\"Name\":\"kpi.Disponibilidad Flota\",\"NativeReferenceName\":\"Disponibilidad Flota\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#1B998B\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'DISPONIBILIDAD DE FLOTA'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 192,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"resumen_card_4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":192,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Repuestos Criticos 90d\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Repuestos Criticos 90d\"},\"Name\":\"kpi.Repuestos Criticos 90d\",\"NativeReferenceName\":\"Repuestos Criticos 90d\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#C0392B\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'REPUESTOS CRÍTICOS 90 D'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 328,
+     "y": 192,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"resumen_card_5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":328,\"y\":192,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.OPEX Var %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"OPEX Var %\"},\"Name\":\"kpi.OPEX Var %\",\"NativeReferenceName\":\"OPEX Var %\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#E3A008\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'OPEX 2026 VAR. %'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 632,
+     "y": 192,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"resumen_card_6\",\"layouts\":[{\"id\":0,\"position\":{\"x\":632,\"y\":192,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.CAPEX Var %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"CAPEX Var %\"},\"Name\":\"kpi.CAPEX Var %\",\"NativeReferenceName\":\"CAPEX Var %\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#E3A008\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'CAPEX 2026 VAR. %'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 936,
+     "y": 192,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"resumen_card_7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":936,\"y\":192,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Ordenes Bloqueadas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Ordenes Bloqueadas\"},\"Name\":\"kpi.Ordenes Bloqueadas\",\"NativeReferenceName\":\"Ordenes Bloqueadas\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#C0392B\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'ÓRDENES BLOQUEADAS'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 296,
+     "z": 0,
+     "width": 600,
+     "height": 374,
+     "config": "{\"name\":\"resumen_kpi_detalle\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":296,\"z\":0,\"width\":600,\"height\":374}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi_texto.indicador\"},{\"queryRef\":\"kpi_texto.valor_txt\"},{\"queryRef\":\"kpi_texto.meta_txt\"},{\"queryRef\":\"kpi_texto.estado\"},{\"queryRef\":\"kpi_texto.detalle\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi_texto\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"indicador\"},\"Name\":\"kpi_texto.indicador\",\"NativeReferenceName\":\"indicador\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"valor_txt\"},\"Name\":\"kpi_texto.valor_txt\",\"NativeReferenceName\":\"valor_txt\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"meta_txt\"},\"Name\":\"kpi_texto.meta_txt\",\"NativeReferenceName\":\"meta_txt\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"estado\"},\"Name\":\"kpi_texto.estado\",\"NativeReferenceName\":\"estado\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"detalle\"},\"Name\":\"kpi_texto.detalle\",\"NativeReferenceName\":\"detalle\"}]},\"objects\":{\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"190D\"}}}},\"selector\":{\"metadata\":\"kpi_texto.indicador\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"70D\"}}}},\"selector\":{\"metadata\":\"kpi_texto.valor_txt\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"60D\"}}}},\"selector\":{\"metadata\":\"kpi_texto.meta_txt\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"80D\"}}}},\"selector\":{\"metadata\":\"kpi_texto.estado\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"190D\"}}}},\"selector\":{\"metadata\":\"kpi_texto.detalle\"}}],\"grid\":[{\"properties\":{\"gridVertical\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"gridHorizontal\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Semáforo de indicadores'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 640,
+     "y": 296,
+     "z": 0,
+     "width": 616,
+     "height": 180,
+     "config": "{\"name\":\"resumen_backlog_tipo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":296,\"z\":0,\"width\":616,\"height\":180}}],\"singleVisual\":{\"visualType\":\"barChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"backlog_tipo.tipo_mantenimiento\"}],\"Y\":[{\"queryRef\":\"Sum(backlog_tipo.horas)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"backlog_tipo\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"tipo_mantenimiento\"},\"Name\":\"backlog_tipo.tipo_mantenimiento\",\"NativeReferenceName\":\"tipo_mantenimiento\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"horas\"}},\"Function\":0},\"Name\":\"Sum(backlog_tipo.horas)\",\"NativeReferenceName\":\"Suma de horas\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Backlog por tipo (horas restantes)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 640,
+     "y": 492,
+     "z": 0,
+     "width": 616,
+     "height": 178,
+     "config": "{\"name\":\"resumen_disp_tipo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":492,\"z\":0,\"width\":616,\"height\":178}}],\"singleVisual\":{\"visualType\":\"barChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"confiabilidad_tipo.tipo_equipo\"}],\"Y\":[{\"queryRef\":\"Sum(confiabilidad_tipo.disponibilidad_pct)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"confiabilidad_tipo\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"tipo_equipo\"},\"Name\":\"confiabilidad_tipo.tipo_equipo\",\"NativeReferenceName\":\"tipo_equipo\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"disponibilidad_pct\"}},\"Function\":0},\"Name\":\"Sum(confiabilidad_tipo.disponibilidad_pct)\",\"NativeReferenceName\":\"Suma de disponibilidad_pct\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Disponibilidad por tipo de equipo (%)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 696,
+     "z": 0,
+     "width": 1232,
+     "height": 16,
+     "config": "{\"name\":\"resumen_pie\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":696,\"z\":0,\"width\":1232,\"height\":16}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Datos sintéticos · corte 2026-12-13 · Maintenance Planning Control Tower\",\"textStyle\":{\"fontSize\":\"9pt\",\"fontWeight\":\"normal\",\"color\":\"#5B6770\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    }
+   ],
+   "config": "{}",
+   "displayOption": 1,
+   "width": 1280,
+   "height": 720
+  },
+  {
+   "id": 1,
+   "name": "cumplimiento",
+   "displayName": "2 · Cumplimiento del programa",
+   "filters": "[]",
+   "ordinal": 1,
+   "visualContainers": [
+    {
+     "x": 24,
+     "y": 12,
+     "z": 0,
+     "width": 1100,
+     "height": 34,
+     "config": "{\"name\":\"cumplimiento_titulo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":12,\"z\":0,\"width\":1100,\"height\":34}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"2 · Cumplimiento del programa\",\"textStyle\":{\"fontSize\":\"22pt\",\"fontWeight\":\"bold\",\"color\":\"#0B4F6C\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 46,
+     "z": 0,
+     "width": 1180,
+     "height": 20,
+     "config": "{\"name\":\"cumplimiento_subtitulo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":46,\"z\":0,\"width\":1180,\"height\":20}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"¿Se ejecutó lo programado en su semana? Evolución, centros y causas de desviación.\",\"textStyle\":{\"fontSize\":\"10pt\",\"fontWeight\":\"normal\",\"color\":\"#5B6770\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"cumplimiento_card_0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Cumplimiento Programa\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Cumplimiento Programa\"},\"Name\":\"kpi.Cumplimiento Programa\",\"NativeReferenceName\":\"Cumplimiento Programa\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#0B4F6C\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'CUMPLIMIENTO 2026'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 328,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"cumplimiento_card_1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":328,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Cumplimiento 2025\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Cumplimiento 2025\"},\"Name\":\"kpi.Cumplimiento 2025\",\"NativeReferenceName\":\"Cumplimiento 2025\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#1B998B\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'CUMPLIMIENTO 2025'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 632,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"cumplimiento_card_2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":632,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Programadas 2026\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Programadas 2026\"},\"Name\":\"kpi.Programadas 2026\",\"NativeReferenceName\":\"Programadas 2026\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#0B4F6C\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'ÓRDENES PROGRAMADAS 2026'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 936,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"cumplimiento_card_3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":936,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.No Ejecutadas 2026\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"No Ejecutadas 2026\"},\"Name\":\"kpi.No Ejecutadas 2026\",\"NativeReferenceName\":\"No Ejecutadas 2026\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#C0392B\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'ÓRDENES NO EJECUTADAS 2026'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 192,
+     "z": 0,
+     "width": 760,
+     "height": 250,
+     "config": "{\"name\":\"cumplimiento_evolucion\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":192,\"z\":0,\"width\":760,\"height\":250}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"cumplimiento_semanal.etiqueta\"}],\"Y\":[{\"queryRef\":\"Sum(cumplimiento_semanal.cumplimiento_pct)\"},{\"queryRef\":\"Sum(cumplimiento_semanal.media_movil_pct)\"},{\"queryRef\":\"Sum(cumplimiento_semanal.meta_pct)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"cumplimiento_semanal\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"etiqueta\"},\"Name\":\"cumplimiento_semanal.etiqueta\",\"NativeReferenceName\":\"etiqueta\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"cumplimiento_pct\"}},\"Function\":0},\"Name\":\"Sum(cumplimiento_semanal.cumplimiento_pct)\",\"NativeReferenceName\":\"Suma de cumplimiento_pct\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"media_movil_pct\"}},\"Function\":0},\"Name\":\"Sum(cumplimiento_semanal.media_movil_pct)\",\"NativeReferenceName\":\"Suma de media_movil_pct\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"meta_pct\"}},\"Function\":0},\"Name\":\"Sum(cumplimiento_semanal.meta_pct)\",\"NativeReferenceName\":\"Suma de meta_pct\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Cumplimiento semanal vs. media móvil de 8 semanas y meta (%)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 800,
+     "y": 192,
+     "z": 0,
+     "width": 456,
+     "height": 250,
+     "config": "{\"name\":\"cumplimiento_centro\",\"layouts\":[{\"id\":0,\"position\":{\"x\":800,\"y\":192,\"z\":0,\"width\":456,\"height\":250}}],\"singleVisual\":{\"visualType\":\"barChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"cumplimiento_centro_2026.nombre_centro\"}],\"Y\":[{\"queryRef\":\"Sum(cumplimiento_centro_2026.cumplimiento_pct)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"cumplimiento_centro_2026\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"nombre_centro\"},\"Name\":\"cumplimiento_centro_2026.nombre_centro\",\"NativeReferenceName\":\"nombre_centro\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"cumplimiento_pct\"}},\"Function\":0},\"Name\":\"Sum(cumplimiento_centro_2026.cumplimiento_pct)\",\"NativeReferenceName\":\"Suma de cumplimiento_pct\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Cumplimiento 2026 por centro (%)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 458,
+     "z": 0,
+     "width": 600,
+     "height": 220,
+     "config": "{\"name\":\"cumplimiento_causas\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":458,\"z\":0,\"width\":600,\"height\":220}}],\"singleVisual\":{\"visualType\":\"barChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"causas_desviacion.causa\"}],\"Y\":[{\"queryRef\":\"Sum(causas_desviacion.ordenes)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"causas_desviacion\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"causa\"},\"Name\":\"causas_desviacion.causa\",\"NativeReferenceName\":\"causa\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"ordenes\"}},\"Function\":0},\"Name\":\"Sum(causas_desviacion.ordenes)\",\"NativeReferenceName\":\"Suma de ordenes\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Causas de desviación (órdenes no ejecutadas)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 640,
+     "y": 458,
+     "z": 0,
+     "width": 616,
+     "height": 220,
+     "config": "{\"name\":\"cumplimiento_tabla\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":458,\"z\":0,\"width\":616,\"height\":220}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"cumplimiento_centro_2026.nombre_centro\"},{\"queryRef\":\"cumplimiento_centro_2026.programadas\"},{\"queryRef\":\"cumplimiento_centro_2026.ejecutadas\"},{\"queryRef\":\"cumplimiento_centro_2026.cumplimiento_pct\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"cumplimiento_centro_2026\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"nombre_centro\"},\"Name\":\"cumplimiento_centro_2026.nombre_centro\",\"NativeReferenceName\":\"nombre_centro\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"programadas\"},\"Name\":\"cumplimiento_centro_2026.programadas\",\"NativeReferenceName\":\"programadas\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"ejecutadas\"},\"Name\":\"cumplimiento_centro_2026.ejecutadas\",\"NativeReferenceName\":\"ejecutadas\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"cumplimiento_pct\"},\"Name\":\"cumplimiento_centro_2026.cumplimiento_pct\",\"NativeReferenceName\":\"cumplimiento_pct\"}]},\"objects\":{\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"200D\"}}}},\"selector\":{\"metadata\":\"cumplimiento_centro_2026.nombre_centro\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"110D\"}}}},\"selector\":{\"metadata\":\"cumplimiento_centro_2026.programadas\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"110D\"}}}},\"selector\":{\"metadata\":\"cumplimiento_centro_2026.ejecutadas\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"170D\"}}}},\"selector\":{\"metadata\":\"cumplimiento_centro_2026.cumplimiento_pct\"}}],\"grid\":[{\"properties\":{\"gridVertical\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"gridHorizontal\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Programa 2026 por centro'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 696,
+     "z": 0,
+     "width": 1232,
+     "height": 16,
+     "config": "{\"name\":\"cumplimiento_pie\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":696,\"z\":0,\"width\":1232,\"height\":16}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Datos sintéticos · corte 2026-12-13 · Maintenance Planning Control Tower\",\"textStyle\":{\"fontSize\":\"9pt\",\"fontWeight\":\"normal\",\"color\":\"#5B6770\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    }
+   ],
+   "config": "{}",
+   "displayOption": 1,
+   "width": 1280,
+   "height": 720
+  },
+  {
+   "id": 2,
+   "name": "backlog",
+   "displayName": "3 · Backlog y bad actors",
+   "filters": "[]",
+   "ordinal": 2,
+   "visualContainers": [
+    {
+     "x": 24,
+     "y": 12,
+     "z": 0,
+     "width": 1100,
+     "height": 34,
+     "config": "{\"name\":\"backlog_titulo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":12,\"z\":0,\"width\":1100,\"height\":34}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"3 · Backlog y bad actors\",\"textStyle\":{\"fontSize\":\"22pt\",\"fontWeight\":\"bold\",\"color\":\"#0B4F6C\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 46,
+     "z": 0,
+     "width": 1180,
+     "height": 20,
+     "config": "{\"name\":\"backlog_subtitulo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":46,\"z\":0,\"width\":1180,\"height\":20}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"La cartera abierta en semanas-hombre y el Pareto que concentra el trabajo correctivo.\",\"textStyle\":{\"fontSize\":\"10pt\",\"fontWeight\":\"normal\",\"color\":\"#5B6770\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"backlog_card_0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Backlog Semanas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Backlog Semanas\"},\"Name\":\"kpi.Backlog Semanas\",\"NativeReferenceName\":\"Backlog Semanas\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#C0392B\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'BACKLOG TOTAL'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 328,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"backlog_card_1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":328,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Backlog Horas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Backlog Horas\"},\"Name\":\"kpi.Backlog Horas\",\"NativeReferenceName\":\"Backlog Horas\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#C0392B\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'HORAS DE BACKLOG'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 632,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"backlog_card_2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":632,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Backlog Correctivo Semanas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Backlog Correctivo Semanas\"},\"Name\":\"kpi.Backlog Correctivo Semanas\",\"NativeReferenceName\":\"Backlog Correctivo Semanas\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#E3A008\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'BACKLOG CORRECTIVO'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 936,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"backlog_card_3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":936,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Ordenes Bloqueadas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Ordenes Bloqueadas\"},\"Name\":\"kpi.Ordenes Bloqueadas\",\"NativeReferenceName\":\"Ordenes Bloqueadas\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#E3A008\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'ÓRDENES BLOQUEADAS'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 192,
+     "z": 0,
+     "width": 380,
+     "height": 250,
+     "config": "{\"name\":\"backlog_donut\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":192,\"z\":0,\"width\":380,\"height\":250}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"backlog_tipo.tipo_mantenimiento\"}],\"Y\":[{\"queryRef\":\"Sum(backlog_tipo.horas)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"backlog_tipo\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"tipo_mantenimiento\"},\"Name\":\"backlog_tipo.tipo_mantenimiento\",\"NativeReferenceName\":\"tipo_mantenimiento\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"horas\"}},\"Function\":0},\"Name\":\"Sum(backlog_tipo.horas)\",\"NativeReferenceName\":\"Suma de horas\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Distribución del backlog (horas)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 416,
+     "y": 192,
+     "z": 0,
+     "width": 840,
+     "height": 250,
+     "config": "{\"name\":\"backlog_centro\",\"layouts\":[{\"id\":0,\"position\":{\"x\":416,\"y\":192,\"z\":0,\"width\":840,\"height\":250}}],\"singleVisual\":{\"visualType\":\"barChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"backlog_centro.nombre_centro\"}],\"Y\":[{\"queryRef\":\"Sum(backlog_centro.horas_correctivo)\"},{\"queryRef\":\"Sum(backlog_centro.horas_planificadas)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"backlog_centro\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"nombre_centro\"},\"Name\":\"backlog_centro.nombre_centro\",\"NativeReferenceName\":\"nombre_centro\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"horas_correctivo\"}},\"Function\":0},\"Name\":\"Sum(backlog_centro.horas_correctivo)\",\"NativeReferenceName\":\"Suma de horas_correctivo\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"horas_planificadas\"}},\"Function\":0},\"Name\":\"Sum(backlog_centro.horas_planificadas)\",\"NativeReferenceName\":\"Suma de horas_planificadas\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Backlog por centro: correctivo vs. planificado (horas)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 458,
+     "z": 0,
+     "width": 500,
+     "height": 220,
+     "config": "{\"name\":\"backlog_bad_actors\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":458,\"z\":0,\"width\":500,\"height\":220}}],\"singleVisual\":{\"visualType\":\"barChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"bad_actors_top9.codigo\"}],\"Y\":[{\"queryRef\":\"Sum(bad_actors_top9.horas_backlog)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"bad_actors_top9\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"codigo\"},\"Name\":\"bad_actors_top9.codigo\",\"NativeReferenceName\":\"codigo\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"horas_backlog\"}},\"Function\":0},\"Name\":\"Sum(bad_actors_top9.horas_backlog)\",\"NativeReferenceName\":\"Suma de horas_backlog\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Top 9 bad actors (horas de backlog correctivo)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 540,
+     "y": 458,
+     "z": 0,
+     "width": 716,
+     "height": 220,
+     "config": "{\"name\":\"backlog_tabla\",\"layouts\":[{\"id\":0,\"position\":{\"x\":540,\"y\":458,\"z\":0,\"width\":716,\"height\":220}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"bad_actors_top9.ranking\"},{\"queryRef\":\"bad_actors_top9.codigo\"},{\"queryRef\":\"bad_actors_top9.tipo_equipo\"},{\"queryRef\":\"bad_actors_top9.horas_backlog\"},{\"queryRef\":\"bad_actors_top9.participacion_pct\"},{\"queryRef\":\"bad_actors_top9.acumulado_pct\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"bad_actors_top9\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"ranking\"},\"Name\":\"bad_actors_top9.ranking\",\"NativeReferenceName\":\"ranking\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"codigo\"},\"Name\":\"bad_actors_top9.codigo\",\"NativeReferenceName\":\"codigo\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"tipo_equipo\"},\"Name\":\"bad_actors_top9.tipo_equipo\",\"NativeReferenceName\":\"tipo_equipo\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"horas_backlog\"},\"Name\":\"bad_actors_top9.horas_backlog\",\"NativeReferenceName\":\"horas_backlog\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"participacion_pct\"},\"Name\":\"bad_actors_top9.participacion_pct\",\"NativeReferenceName\":\"participacion_pct\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"acumulado_pct\"},\"Name\":\"bad_actors_top9.acumulado_pct\",\"NativeReferenceName\":\"acumulado_pct\"}]},\"objects\":{\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"60D\"}}}},\"selector\":{\"metadata\":\"bad_actors_top9.ranking\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"90D\"}}}},\"selector\":{\"metadata\":\"bad_actors_top9.codigo\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"160D\"}}}},\"selector\":{\"metadata\":\"bad_actors_top9.tipo_equipo\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"120D\"}}}},\"selector\":{\"metadata\":\"bad_actors_top9.horas_backlog\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"140D\"}}}},\"selector\":{\"metadata\":\"bad_actors_top9.participacion_pct\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"140D\"}}}},\"selector\":{\"metadata\":\"bad_actors_top9.acumulado_pct\"}}],\"grid\":[{\"properties\":{\"gridVertical\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"gridHorizontal\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Pareto de bad actors'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 696,
+     "z": 0,
+     "width": 1232,
+     "height": 16,
+     "config": "{\"name\":\"backlog_pie\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":696,\"z\":0,\"width\":1232,\"height\":16}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Datos sintéticos · corte 2026-12-13 · Maintenance Planning Control Tower\",\"textStyle\":{\"fontSize\":\"9pt\",\"fontWeight\":\"normal\",\"color\":\"#5B6770\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    }
+   ],
+   "config": "{}",
+   "displayOption": 1,
+   "width": 1280,
+   "height": 720
+  },
+  {
+   "id": 3,
+   "name": "confiabilidad",
+   "displayName": "4 · Confiabilidad",
+   "filters": "[]",
+   "ordinal": 3,
+   "visualContainers": [
+    {
+     "x": 24,
+     "y": 12,
+     "z": 0,
+     "width": 1100,
+     "height": 34,
+     "config": "{\"name\":\"confiabilidad_titulo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":12,\"z\":0,\"width\":1100,\"height\":34}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"4 · Confiabilidad\",\"textStyle\":{\"fontSize\":\"22pt\",\"fontWeight\":\"bold\",\"color\":\"#0B4F6C\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 46,
+     "z": 0,
+     "width": 1180,
+     "height": 20,
+     "config": "{\"name\":\"confiabilidad_subtitulo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":46,\"z\":0,\"width\":1180,\"height\":20}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Disponibilidad, MTBF y MTTR: dónde se concentra la parada no programada.\",\"textStyle\":{\"fontSize\":\"10pt\",\"fontWeight\":\"normal\",\"color\":\"#5B6770\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 88,
+     "z": 0,
+     "width": 232,
+     "height": 88,
+     "config": "{\"name\":\"confiabilidad_card_0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":88,\"z\":0,\"width\":232,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Disponibilidad Flota\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Disponibilidad Flota\"},\"Name\":\"kpi.Disponibilidad Flota\",\"NativeReferenceName\":\"Disponibilidad Flota\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#1B998B\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'DISPONIBILIDAD DE FLOTA'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 272,
+     "y": 88,
+     "z": 0,
+     "width": 232,
+     "height": 88,
+     "config": "{\"name\":\"confiabilidad_card_1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":272,\"y\":88,\"z\":0,\"width\":232,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.MTBF Global\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"MTBF Global\"},\"Name\":\"kpi.MTBF Global\",\"NativeReferenceName\":\"MTBF Global\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#0B4F6C\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'MTBF GLOBAL (H)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 520,
+     "y": 88,
+     "z": 0,
+     "width": 232,
+     "height": 88,
+     "config": "{\"name\":\"confiabilidad_card_2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":520,\"y\":88,\"z\":0,\"width\":232,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.MTTR Global\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"MTTR Global\"},\"Name\":\"kpi.MTTR Global\",\"NativeReferenceName\":\"MTTR Global\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#E3A008\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'MTTR GLOBAL (H)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 768,
+     "y": 88,
+     "z": 0,
+     "width": 232,
+     "height": 88,
+     "config": "{\"name\":\"confiabilidad_card_3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":768,\"y\":88,\"z\":0,\"width\":232,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Equipos Bajo Meta\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Equipos Bajo Meta\"},\"Name\":\"kpi.Equipos Bajo Meta\",\"NativeReferenceName\":\"Equipos Bajo Meta\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#C0392B\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'EQUIPOS BAJO META'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 1016,
+     "y": 88,
+     "z": 0,
+     "width": 232,
+     "height": 88,
+     "config": "{\"name\":\"confiabilidad_card_4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1016,\"y\":88,\"z\":0,\"width\":232,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Horas Parada\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Horas Parada\"},\"Name\":\"kpi.Horas Parada\",\"NativeReferenceName\":\"Horas Parada\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#C0392B\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'HORAS DE PARADA'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 192,
+     "z": 0,
+     "width": 600,
+     "height": 250,
+     "config": "{\"name\":\"confiabilidad_tipo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":192,\"z\":0,\"width\":600,\"height\":250}}],\"singleVisual\":{\"visualType\":\"barChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"confiabilidad_tipo.tipo_equipo\"}],\"Y\":[{\"queryRef\":\"Sum(confiabilidad_tipo.disponibilidad_pct)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"confiabilidad_tipo\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"tipo_equipo\"},\"Name\":\"confiabilidad_tipo.tipo_equipo\",\"NativeReferenceName\":\"tipo_equipo\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"disponibilidad_pct\"}},\"Function\":0},\"Name\":\"Sum(confiabilidad_tipo.disponibilidad_pct)\",\"NativeReferenceName\":\"Suma de disponibilidad_pct\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Disponibilidad por tipo de equipo (%)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 640,
+     "y": 192,
+     "z": 0,
+     "width": 616,
+     "height": 250,
+     "config": "{\"name\":\"confiabilidad_scatter\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":192,\"z\":0,\"width\":616,\"height\":250}}],\"singleVisual\":{\"visualType\":\"scatterChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"confiabilidad_equipo.codigo\"}],\"X\":[{\"queryRef\":\"Sum(confiabilidad_equipo.mtbf_h)\"}],\"Y\":[{\"queryRef\":\"Sum(confiabilidad_equipo.mttr_h)\"}],\"Size\":[{\"queryRef\":\"Sum(confiabilidad_equipo.n_fallas)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"confiabilidad_equipo\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"codigo\"},\"Name\":\"confiabilidad_equipo.codigo\",\"NativeReferenceName\":\"codigo\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"mtbf_h\"}},\"Function\":0},\"Name\":\"Sum(confiabilidad_equipo.mtbf_h)\",\"NativeReferenceName\":\"Suma de mtbf_h\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"mttr_h\"}},\"Function\":0},\"Name\":\"Sum(confiabilidad_equipo.mttr_h)\",\"NativeReferenceName\":\"Suma de mttr_h\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"n_fallas\"}},\"Function\":0},\"Name\":\"Sum(confiabilidad_equipo.n_fallas)\",\"NativeReferenceName\":\"Suma de n_fallas\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'MTBF vs. MTTR por equipo (tamaño = nº de fallas)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 458,
+     "z": 0,
+     "width": 1232,
+     "height": 220,
+     "config": "{\"name\":\"confiabilidad_tabla\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":458,\"z\":0,\"width\":1232,\"height\":220}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"confiabilidad_peores.codigo\"},{\"queryRef\":\"confiabilidad_peores.tipo_equipo\"},{\"queryRef\":\"confiabilidad_peores.nombre_centro\"},{\"queryRef\":\"confiabilidad_peores.criticidad\"},{\"queryRef\":\"confiabilidad_peores.es_bad_actor\"},{\"queryRef\":\"confiabilidad_peores.n_fallas\"},{\"queryRef\":\"confiabilidad_peores.horas_parada\"},{\"queryRef\":\"confiabilidad_peores.disponibilidad_pct\"},{\"queryRef\":\"confiabilidad_peores.mtbf_h\"},{\"queryRef\":\"confiabilidad_peores.mttr_h\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"confiabilidad_peores\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"codigo\"},\"Name\":\"confiabilidad_peores.codigo\",\"NativeReferenceName\":\"codigo\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"tipo_equipo\"},\"Name\":\"confiabilidad_peores.tipo_equipo\",\"NativeReferenceName\":\"tipo_equipo\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"nombre_centro\"},\"Name\":\"confiabilidad_peores.nombre_centro\",\"NativeReferenceName\":\"nombre_centro\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"criticidad\"},\"Name\":\"confiabilidad_peores.criticidad\",\"NativeReferenceName\":\"criticidad\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"es_bad_actor\"},\"Name\":\"confiabilidad_peores.es_bad_actor\",\"NativeReferenceName\":\"es_bad_actor\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"n_fallas\"},\"Name\":\"confiabilidad_peores.n_fallas\",\"NativeReferenceName\":\"n_fallas\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"horas_parada\"},\"Name\":\"confiabilidad_peores.horas_parada\",\"NativeReferenceName\":\"horas_parada\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"disponibilidad_pct\"},\"Name\":\"confiabilidad_peores.disponibilidad_pct\",\"NativeReferenceName\":\"disponibilidad_pct\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"mtbf_h\"},\"Name\":\"confiabilidad_peores.mtbf_h\",\"NativeReferenceName\":\"mtbf_h\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"mttr_h\"},\"Name\":\"confiabilidad_peores.mttr_h\",\"NativeReferenceName\":\"mttr_h\"}]},\"objects\":{\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"110D\"}}}},\"selector\":{\"metadata\":\"confiabilidad_peores.codigo\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"130D\"}}}},\"selector\":{\"metadata\":\"confiabilidad_peores.tipo_equipo\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"160D\"}}}},\"selector\":{\"metadata\":\"confiabilidad_peores.nombre_centro\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"80D\"}}}},\"selector\":{\"metadata\":\"confiabilidad_peores.criticidad\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"90D\"}}}},\"selector\":{\"metadata\":\"confiabilidad_peores.es_bad_actor\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"70D\"}}}},\"selector\":{\"metadata\":\"confiabilidad_peores.n_fallas\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"100D\"}}}},\"selector\":{\"metadata\":\"confiabilidad_peores.horas_parada\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"130D\"}}}},\"selector\":{\"metadata\":\"confiabilidad_peores.disponibilidad_pct\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"90D\"}}}},\"selector\":{\"metadata\":\"confiabilidad_peores.mtbf_h\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"90D\"}}}},\"selector\":{\"metadata\":\"confiabilidad_peores.mttr_h\"}}],\"grid\":[{\"properties\":{\"gridVertical\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"gridHorizontal\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Peores equipos por disponibilidad'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 696,
+     "z": 0,
+     "width": 1232,
+     "height": 16,
+     "config": "{\"name\":\"confiabilidad_pie\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":696,\"z\":0,\"width\":1232,\"height\":16}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Datos sintéticos · corte 2026-12-13 · Maintenance Planning Control Tower\",\"textStyle\":{\"fontSize\":\"9pt\",\"fontWeight\":\"normal\",\"color\":\"#5B6770\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    }
+   ],
+   "config": "{}",
+   "displayOption": 1,
+   "width": 1280,
+   "height": 720
+  },
+  {
+   "id": 4,
+   "name": "presupuesto",
+   "displayName": "5 · Presupuesto OPEX / CAPEX",
+   "filters": "[]",
+   "ordinal": 4,
+   "visualContainers": [
+    {
+     "x": 24,
+     "y": 12,
+     "z": 0,
+     "width": 1100,
+     "height": 34,
+     "config": "{\"name\":\"presupuesto_titulo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":12,\"z\":0,\"width\":1100,\"height\":34}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"5 · Presupuesto OPEX / CAPEX\",\"textStyle\":{\"fontSize\":\"22pt\",\"fontWeight\":\"bold\",\"color\":\"#0B4F6C\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 46,
+     "z": 0,
+     "width": 1180,
+     "height": 20,
+     "config": "{\"name\":\"presupuesto_subtitulo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":46,\"z\":0,\"width\":1180,\"height\":20}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Ejecución real contra presupuesto vigente, por mes, centro de coste y proyecto.\",\"textStyle\":{\"fontSize\":\"10pt\",\"fontWeight\":\"normal\",\"color\":\"#5B6770\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"presupuesto_card_0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.OPEX 2026 Real\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"OPEX 2026 Real\"},\"Name\":\"kpi.OPEX 2026 Real\",\"NativeReferenceName\":\"OPEX 2026 Real\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#0B4F6C\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'OPEX 2026 REAL'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 328,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"presupuesto_card_1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":328,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.OPEX Var %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"OPEX Var %\"},\"Name\":\"kpi.OPEX Var %\",\"NativeReferenceName\":\"OPEX Var %\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#E3A008\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'OPEX 2026 VAR. %'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 632,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"presupuesto_card_2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":632,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.CAPEX 2026 Real\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"CAPEX 2026 Real\"},\"Name\":\"kpi.CAPEX 2026 Real\",\"NativeReferenceName\":\"CAPEX 2026 Real\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#0B4F6C\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'CAPEX 2026 REAL'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 936,
+     "y": 88,
+     "z": 0,
+     "width": 288,
+     "height": 88,
+     "config": "{\"name\":\"presupuesto_card_3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":936,\"y\":88,\"z\":0,\"width\":288,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.CAPEX Var %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"CAPEX Var %\"},\"Name\":\"kpi.CAPEX Var %\",\"NativeReferenceName\":\"CAPEX Var %\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#E3A008\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'CAPEX 2026 VAR. %'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 192,
+     "z": 0,
+     "width": 760,
+     "height": 250,
+     "config": "{\"name\":\"presupuesto_mensual\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":192,\"z\":0,\"width\":760,\"height\":250}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"opex_mensual_2026.anio_mes\"}],\"Y\":[{\"queryRef\":\"Sum(opex_mensual_2026.vigente_usd)\"},{\"queryRef\":\"Sum(opex_mensual_2026.real_usd)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"opex_mensual_2026\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"anio_mes\"},\"Name\":\"opex_mensual_2026.anio_mes\",\"NativeReferenceName\":\"anio_mes\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"vigente_usd\"}},\"Function\":0},\"Name\":\"Sum(opex_mensual_2026.vigente_usd)\",\"NativeReferenceName\":\"Suma de vigente_usd\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"real_usd\"}},\"Function\":0},\"Name\":\"Sum(opex_mensual_2026.real_usd)\",\"NativeReferenceName\":\"Suma de real_usd\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'OPEX 2026: real vs. presupuesto vigente (USD)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 800,
+     "y": 192,
+     "z": 0,
+     "width": 456,
+     "height": 250,
+     "config": "{\"name\":\"presupuesto_centro\",\"layouts\":[{\"id\":0,\"position\":{\"x\":800,\"y\":192,\"z\":0,\"width\":456,\"height\":250}}],\"singleVisual\":{\"visualType\":\"barChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"opex_centro_2026.nombre_centro\"}],\"Y\":[{\"queryRef\":\"Sum(opex_centro_2026.variacion_pct)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"opex_centro_2026\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"nombre_centro\"},\"Name\":\"opex_centro_2026.nombre_centro\",\"NativeReferenceName\":\"nombre_centro\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"variacion_pct\"}},\"Function\":0},\"Name\":\"Sum(opex_centro_2026.variacion_pct)\",\"NativeReferenceName\":\"Suma de variacion_pct\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'OPEX 2026: variación por centro (%)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 458,
+     "z": 0,
+     "width": 1232,
+     "height": 220,
+     "config": "{\"name\":\"presupuesto_capex\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":458,\"z\":0,\"width\":1232,\"height\":220}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"capex_proyectos.aufnr\"},{\"queryRef\":\"capex_proyectos.texto_corto\"},{\"queryRef\":\"capex_proyectos.anio\"},{\"queryRef\":\"capex_proyectos.nombre_centro\"},{\"queryRef\":\"capex_proyectos.costo_plan\"},{\"queryRef\":\"capex_proyectos.costo_total\"},{\"queryRef\":\"capex_proyectos.variacion_pct\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"capex_proyectos\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"aufnr\"},\"Name\":\"capex_proyectos.aufnr\",\"NativeReferenceName\":\"aufnr\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"texto_corto\"},\"Name\":\"capex_proyectos.texto_corto\",\"NativeReferenceName\":\"texto_corto\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"anio\"},\"Name\":\"capex_proyectos.anio\",\"NativeReferenceName\":\"anio\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"nombre_centro\"},\"Name\":\"capex_proyectos.nombre_centro\",\"NativeReferenceName\":\"nombre_centro\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"costo_plan\"},\"Name\":\"capex_proyectos.costo_plan\",\"NativeReferenceName\":\"costo_plan\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"costo_total\"},\"Name\":\"capex_proyectos.costo_total\",\"NativeReferenceName\":\"costo_total\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"variacion_pct\"},\"Name\":\"capex_proyectos.variacion_pct\",\"NativeReferenceName\":\"variacion_pct\"}]},\"objects\":{\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"110D\"}}}},\"selector\":{\"metadata\":\"capex_proyectos.aufnr\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"330D\"}}}},\"selector\":{\"metadata\":\"capex_proyectos.texto_corto\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"60D\"}}}},\"selector\":{\"metadata\":\"capex_proyectos.anio\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"160D\"}}}},\"selector\":{\"metadata\":\"capex_proyectos.nombre_centro\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"130D\"}}}},\"selector\":{\"metadata\":\"capex_proyectos.costo_plan\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"130D\"}}}},\"selector\":{\"metadata\":\"capex_proyectos.costo_total\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"110D\"}}}},\"selector\":{\"metadata\":\"capex_proyectos.variacion_pct\"}}],\"grid\":[{\"properties\":{\"gridVertical\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"gridHorizontal\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Proyectos CAPEX: plan vs. real'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 696,
+     "z": 0,
+     "width": 1232,
+     "height": 16,
+     "config": "{\"name\":\"presupuesto_pie\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":696,\"z\":0,\"width\":1232,\"height\":16}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Datos sintéticos · corte 2026-12-13 · Maintenance Planning Control Tower\",\"textStyle\":{\"fontSize\":\"9pt\",\"fontWeight\":\"normal\",\"color\":\"#5B6770\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    }
+   ],
+   "config": "{}",
+   "displayOption": 1,
+   "width": 1280,
+   "height": 720
+  },
+  {
+   "id": 5,
+   "name": "parada_2027",
+   "displayName": "6 · Parada mayor 2027",
+   "filters": "[]",
+   "ordinal": 5,
+   "visualContainers": [
+    {
+     "x": 24,
+     "y": 12,
+     "z": 0,
+     "width": 1100,
+     "height": 34,
+     "config": "{\"name\":\"parada_2027_titulo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":12,\"z\":0,\"width\":1100,\"height\":34}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"6 · Parada mayor 2027\",\"textStyle\":{\"fontSize\":\"22pt\",\"fontWeight\":\"bold\",\"color\":\"#0B4F6C\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 46,
+     "z": 0,
+     "width": 1180,
+     "height": 20,
+     "config": "{\"name\":\"parada_2027_subtitulo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":46,\"z\":0,\"width\":1180,\"height\":20}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Plan de la parada PAR-2027-01: actividades, materiales, riesgos y recursos.\",\"textStyle\":{\"fontSize\":\"10pt\",\"fontWeight\":\"normal\",\"color\":\"#5B6770\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 88,
+     "z": 0,
+     "width": 232,
+     "height": 88,
+     "config": "{\"name\":\"parada_card_0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":88,\"z\":0,\"width\":232,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Duracion Parada 2027\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Duracion Parada 2027\"},\"Name\":\"kpi.Duracion Parada 2027\",\"NativeReferenceName\":\"Duracion Parada 2027\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#0B4F6C\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'DURACIÓN PARADA 2027'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 272,
+     "y": 88,
+     "z": 0,
+     "width": 232,
+     "height": 88,
+     "config": "{\"name\":\"parada_card_1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":272,\"y\":88,\"z\":0,\"width\":232,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Criticas Parada 2027\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Criticas Parada 2027\"},\"Name\":\"kpi.Criticas Parada 2027\",\"NativeReferenceName\":\"Criticas Parada 2027\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#E3A008\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'ACTIVIDADES CRÍTICAS'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 520,
+     "y": 88,
+     "z": 0,
+     "width": 232,
+     "height": 88,
+     "config": "{\"name\":\"parada_card_2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":520,\"y\":88,\"z\":0,\"width\":232,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Materiales en Riesgo\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Materiales en Riesgo\"},\"Name\":\"kpi.Materiales en Riesgo\",\"NativeReferenceName\":\"Materiales en Riesgo\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#C0392B\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'MATERIALES EN RIESGO'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 768,
+     "y": 88,
+     "z": 0,
+     "width": 232,
+     "height": 88,
+     "config": "{\"name\":\"parada_card_3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":768,\"y\":88,\"z\":0,\"width\":232,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Riesgos Altos\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Riesgos Altos\"},\"Name\":\"kpi.Riesgos Altos\",\"NativeReferenceName\":\"Riesgos Altos\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#C0392B\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'RIESGOS SEVERIDAD ≥ 15'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 1016,
+     "y": 88,
+     "z": 0,
+     "width": 232,
+     "height": 88,
+     "config": "{\"name\":\"parada_card_4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1016,\"y\":88,\"z\":0,\"width\":232,\"height\":88}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"kpi.Presupuesto Parada 2027\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"kpi\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Presupuesto Parada 2027\"},\"Name\":\"kpi.Presupuesto Parada 2027\",\"NativeReferenceName\":\"Presupuesto Parada 2027\"}]},\"objects\":{\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":\"#0B4F6C\"}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'PRESUPUESTO PARADA 2027'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#5B6770\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 192,
+     "z": 0,
+     "width": 616,
+     "height": 486,
+     "config": "{\"name\":\"parada_actividades\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":192,\"z\":0,\"width\":616,\"height\":486}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"parada_2027_actividades.actividad_id\"},{\"queryRef\":\"parada_2027_actividades.actividad\"},{\"queryRef\":\"parada_2027_actividades.inicio_txt\"},{\"queryRef\":\"parada_2027_actividades.fin_txt\"},{\"queryRef\":\"parada_2027_actividades.duracion_h\"},{\"queryRef\":\"parada_2027_actividades.holgura_h\"},{\"queryRef\":\"parada_2027_actividades.es_critica\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"parada_2027_actividades\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"actividad_id\"},\"Name\":\"parada_2027_actividades.actividad_id\",\"NativeReferenceName\":\"actividad_id\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"actividad\"},\"Name\":\"parada_2027_actividades.actividad\",\"NativeReferenceName\":\"actividad\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"inicio_txt\"},\"Name\":\"parada_2027_actividades.inicio_txt\",\"NativeReferenceName\":\"inicio_txt\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"fin_txt\"},\"Name\":\"parada_2027_actividades.fin_txt\",\"NativeReferenceName\":\"fin_txt\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"duracion_h\"},\"Name\":\"parada_2027_actividades.duracion_h\",\"NativeReferenceName\":\"duracion_h\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"holgura_h\"},\"Name\":\"parada_2027_actividades.holgura_h\",\"NativeReferenceName\":\"holgura_h\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"es_critica\"},\"Name\":\"parada_2027_actividades.es_critica\",\"NativeReferenceName\":\"es_critica\"}]},\"objects\":{\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"70D\"}}}},\"selector\":{\"metadata\":\"parada_2027_actividades.actividad_id\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"220D\"}}}},\"selector\":{\"metadata\":\"parada_2027_actividades.actividad\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"75D\"}}}},\"selector\":{\"metadata\":\"parada_2027_actividades.inicio_txt\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"75D\"}}}},\"selector\":{\"metadata\":\"parada_2027_actividades.fin_txt\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"65D\"}}}},\"selector\":{\"metadata\":\"parada_2027_actividades.duracion_h\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"60D\"}}}},\"selector\":{\"metadata\":\"parada_2027_actividades.holgura_h\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"55D\"}}}},\"selector\":{\"metadata\":\"parada_2027_actividades.es_critica\"}}],\"grid\":[{\"properties\":{\"gridVertical\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"gridHorizontal\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Actividades de la parada PAR-2027-01'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 640,
+     "y": 192,
+     "z": 0,
+     "width": 616,
+     "height": 160,
+     "config": "{\"name\":\"parada_materiales\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":192,\"z\":0,\"width\":616,\"height\":160}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"parada_2027_materiales_riesgo.actividad_id\"},{\"queryRef\":\"parada_2027_materiales_riesgo.descripcion_material\"},{\"queryRef\":\"parada_2027_materiales_riesgo.disponible\"},{\"queryRef\":\"parada_2027_materiales_riesgo.estado_entrega\"},{\"queryRef\":\"parada_2027_materiales_riesgo.desfase_dias\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"parada_2027_materiales_riesgo\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"actividad_id\"},\"Name\":\"parada_2027_materiales_riesgo.actividad_id\",\"NativeReferenceName\":\"actividad_id\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"descripcion_material\"},\"Name\":\"parada_2027_materiales_riesgo.descripcion_material\",\"NativeReferenceName\":\"descripcion_material\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"disponible\"},\"Name\":\"parada_2027_materiales_riesgo.disponible\",\"NativeReferenceName\":\"disponible\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"estado_entrega\"},\"Name\":\"parada_2027_materiales_riesgo.estado_entrega\",\"NativeReferenceName\":\"estado_entrega\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"desfase_dias\"},\"Name\":\"parada_2027_materiales_riesgo.desfase_dias\",\"NativeReferenceName\":\"desfase_dias\"}]},\"objects\":{\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"70D\"}}}},\"selector\":{\"metadata\":\"parada_2027_materiales_riesgo.actividad_id\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"300D\"}}}},\"selector\":{\"metadata\":\"parada_2027_materiales_riesgo.descripcion_material\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"70D\"}}}},\"selector\":{\"metadata\":\"parada_2027_materiales_riesgo.disponible\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"90D\"}}}},\"selector\":{\"metadata\":\"parada_2027_materiales_riesgo.estado_entrega\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"70D\"}}}},\"selector\":{\"metadata\":\"parada_2027_materiales_riesgo.desfase_dias\"}}],\"grid\":[{\"properties\":{\"gridVertical\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"gridHorizontal\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Materiales en riesgo'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 640,
+     "y": 368,
+     "z": 0,
+     "width": 616,
+     "height": 160,
+     "config": "{\"name\":\"parada_riesgos\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":368,\"z\":0,\"width\":616,\"height\":160}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"parada_2027_riesgos.riesgo_id\"},{\"queryRef\":\"parada_2027_riesgos.riesgo\"},{\"queryRef\":\"parada_2027_riesgos.severidad\"},{\"queryRef\":\"parada_2027_riesgos.responsable\"},{\"queryRef\":\"parada_2027_riesgos.estado\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"parada_2027_riesgos\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"riesgo_id\"},\"Name\":\"parada_2027_riesgos.riesgo_id\",\"NativeReferenceName\":\"riesgo_id\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"riesgo\"},\"Name\":\"parada_2027_riesgos.riesgo\",\"NativeReferenceName\":\"riesgo\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"severidad\"},\"Name\":\"parada_2027_riesgos.severidad\",\"NativeReferenceName\":\"severidad\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"responsable\"},\"Name\":\"parada_2027_riesgos.responsable\",\"NativeReferenceName\":\"responsable\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"estado\"},\"Name\":\"parada_2027_riesgos.estado\",\"NativeReferenceName\":\"estado\"}]},\"objects\":{\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"70D\"}}}},\"selector\":{\"metadata\":\"parada_2027_riesgos.riesgo_id\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"340D\"}}}},\"selector\":{\"metadata\":\"parada_2027_riesgos.riesgo\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"70D\"}}}},\"selector\":{\"metadata\":\"parada_2027_riesgos.severidad\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"100D\"}}}},\"selector\":{\"metadata\":\"parada_2027_riesgos.responsable\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"70D\"}}}},\"selector\":{\"metadata\":\"parada_2027_riesgos.estado\"}}],\"grid\":[{\"properties\":{\"gridVertical\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"gridHorizontal\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Registro de riesgos'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 640,
+     "y": 544,
+     "z": 0,
+     "width": 616,
+     "height": 134,
+     "config": "{\"name\":\"parada_recursos\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":544,\"z\":0,\"width\":616,\"height\":134}}],\"singleVisual\":{\"visualType\":\"barChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"parada_2027_recursos.recurso\"}],\"Y\":[{\"queryRef\":\"Sum(parada_2027_recursos.utilizacion_pct)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"parada_2027_recursos\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"recurso\"},\"Name\":\"parada_2027_recursos.recurso\",\"NativeReferenceName\":\"recurso\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"utilizacion_pct\"}},\"Function\":0},\"Name\":\"Sum(parada_2027_recursos.utilizacion_pct)\",\"NativeReferenceName\":\"Suma de utilizacion_pct\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Utilización de recursos (%)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":\"#1F2933\"}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#FFFFFF\"}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":\"#D9E1E8\"}},\"radius\":{\"expr\":{\"Literal\":{\"Value\":\"4D\"}}}}}]}}}",
+     "filters": "[]",
+     "tabOrder": 0
+    },
+    {
+     "x": 24,
+     "y": 696,
+     "z": 0,
+     "width": 1232,
+     "height": 16,
+     "config": "{\"name\":\"parada_2027_pie\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":696,\"z\":0,\"width\":1232,\"height\":16}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Datos sintéticos · corte 2026-12-13 · Maintenance Planning Control Tower\",\"textStyle\":{\"fontSize\":\"9pt\",\"fontWeight\":\"normal\",\"color\":\"#5B6770\"}}],\"horizontalTextAlignment\":\"left\"}]}}]},\"drillFilterOtherVisuals\":true}}",
+     "filters": "[]",
+     "tabOrder": 0
+    }
+   ],
+   "config": "{}",
+   "displayOption": 1,
+   "width": 1280,
+   "height": 720
+  }
+ ],
+ "config": "{\"version\":\"5.51\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU02\",\"version\":\"5.51\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}],\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}",
+ "layoutOptimization": 0
+}

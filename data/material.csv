@@ -1,0 +1,36 @@
+﻿matnr,maktx,tipo_material,meins,precio_unitario,stock_actual,stock_seguridad,punto_pedido,lead_time_dias,criticidad,almacen,proveedor,bajo_punto_pedido
+10000101,Sello mecánico bomba de pulpa 6/4,Repuesto crítico,UN,1850.0,3,6,8,45,A,ALM-01,Flowserve,S
+10000102,Rodamiento de rodillos molino SAG,Repuesto crítico,UN,9400.0,1,2,2,60,A,ALM-01,SKF,S
+10000103,Juego de revestimientos molino SAG,Repuesto crítico,JGO,185000.0,1,1,1,90,A,ALM-02,ME Elecmetal,N
+10000104,Juego de revestimientos molino de bolas,Repuesto crítico,JGO,96000.0,2,1,1,75,A,ALM-02,ME Elecmetal,N
+10000105,Cóncavas chancadora primaria,Repuesto crítico,JGO,42000.0,2,2,3,70,A,ALM-02,Metso,S
+10000106,Manto y bowl liner chancadora secundaria,Repuesto crítico,JGO,28500.0,1,2,2,60,A,ALM-02,Metso,S
+10000107,Rotor y estator celda de flotación,Repuesto crítico,JGO,7800.0,4,2,3,45,A,ALM-01,Outotec,N
+10000108,Kit de sellos hidráulicos scoop,Repuesto crítico,KIT,4200.0,2,2,3,40,A,ALM-01,Sandvik,S
+10000109,Kit de sellos hidráulicos jumbo,Repuesto crítico,KIT,3900.0,3,2,2,40,B,ALM-01,Epiroc,N
+10000110,Variador de frecuencia 250 kW,Repuesto crítico,UN,22000.0,0,1,1,120,A,ALM-03,ABB,S
+10000111,Rodamiento de bolas 22320,Repuesto,UN,620.0,8,4,6,30,B,ALM-01,SKF,N
+10000112,Sello mecánico bomba de agua,Repuesto,UN,480.0,6,3,4,25,B,ALM-01,Grundfos,N
+10000113,Impulsor bomba de pulpa 350 MCR,Repuesto,UN,5400.0,2,1,2,55,B,ALM-02,Warman,N
+10000114,Tela filtrante filtro prensa,Repuesto,UN,1250.0,12,6,8,35,B,ALM-01,FLSmidth,N
+10000115,Placa filtrante 1200 mm,Repuesto,UN,980.0,10,4,6,40,B,ALM-01,FLSmidth,N
+10000116,Sensor de vibración ATEX,Repuesto,UN,1450.0,5,4,5,30,B,ALM-03,SKF,N
+10000117,Sensor de nivel radar,Repuesto,UN,2100.0,3,2,3,35,B,ALM-03,Endress+Hauser,N
+10000118,Polín de carga 35° x 800 mm,Repuesto,UN,180.0,40,30,35,15,C,ALM-01,Continental,N
+10000119,Empalme vulcanizado cinta ST,Consumible,UN,720.0,14,8,10,20,B,ALM-01,Continental,N
+10000120,Aceite sintético ISO VG 320,Consumible,LT,18.0,900,600,700,20,B,ALM-04,Shell,N
+10000121,Aceite hidráulico ISO HM 46,Consumible,LT,12.0,1200,800,900,20,B,ALM-04,Shell,N
+10000122,Grasa EP-2,Consumible,KG,14.0,600,400,450,20,C,ALM-04,Mobil,N
+10000123,Aceite motor diésel 15W-40,Consumible,LT,9.0,1500,900,1000,25,C,ALM-04,Mobil,N
+10000124,Kit de análisis de aceite,Consumible,KIT,90.0,60,30,40,10,C,ALM-03,Bureau Veritas,N
+10000125,Filtro de aire compresor,Consumible,UN,240.0,18,10,12,20,C,ALM-01,Atlas Copco,N
+10000126,Filtro de aceite compresor,Consumible,UN,190.0,16,10,12,20,C,ALM-01,Atlas Copco,N
+10000127,Filtro de aire motor diésel,Consumible,UN,210.0,22,12,16,25,C,ALM-01,Sandvik,N
+10000128,Correa trapezoidal SPB,Consumible,UN,95.0,28,15,20,15,C,ALM-01,Gates,N
+10000129,Perno de revestimiento SAG,Consumible,UN,85.0,240,150,180,30,B,ALM-02,ME Elecmetal,N
+10000130,Perno de revestimiento molino de bolas,Consumible,UN,55.0,300,200,220,30,C,ALM-02,ME Elecmetal,N
+10000131,Trommel SAG unidad,Repuesto crítico,UN,48000.0,0,0,1,110,A,ALM-02,Metso,S
+10000132,Sello de chumacera molino SAG,Repuesto,UN,3600.0,2,2,2,50,A,ALM-02,Metso,N
+10000133,Revestimiento cerámico celda flotación,Consumible,M2,340.0,40,20,25,35,C,ALM-01,Outotec,N
+10000134,Kit de frenos y neumáticos scoop,Repuesto,KIT,6200.0,1,1,2,45,B,ALM-01,Sandvik,S
+10000135,Manguera hidráulica alta presión,Consumible,M,85.0,120,60,80,15,C,ALM-01,Epiroc,N

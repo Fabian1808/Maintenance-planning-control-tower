@@ -1,0 +1,6 @@
+aufnr,texto_corto,anio,centro_coste,nombre_centro,parada_id,tipo_mantenimiento,costo_plan,costo_total,variacion_pct
+40009001,Parada mayor PAR-2026-01: reline SAG y mantenimiento,2026,4110-MOLI,Molienda,PAR-2026-01,Parada mayor,1051345.44,1173527.64,11.621508531011449
+40009502,Telemetría y automatización de bombas de pulpa,2026,4110-MOLI,Molienda,,Mejora,520000.0,548000.0,5.384615384615388
+40009501,Instalación de variador de frecuencia en bomba de pu,2025,4110-MOLI,Molienda,,Mejora,385000.0,402000.0,4.415584415584406
+40009003,Parada menor PAR-2026-02: filtros y espesadores,2026,4110-ESFI,Espesamiento y Filtrado,PAR-2026-02,Parada mayor,145000.0,151000.0,4.137931034482767
+40009002,Parada menor PAR-2025-01: cambio de cóncavas chancad,2025,4110-CHAN,Chancado,PAR-2025-01,Parada mayor,310000.0,298000.0,-3.8709677419354827

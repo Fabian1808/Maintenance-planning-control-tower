@@ -1,0 +1,12 @@
+id,pagina,indicador,valor_txt,unidad,meta_txt,estado,detalle,orden
+1,Ejecutivo,Cumplimiento programa 2026,"80,2%",%,"90,0%",Bajo meta,2025: 87.0% · meta 90%,1
+2,Ejecutivo,Backlog total,"4,47 sem",semanas-hombre,"4,00 sem",Sobre meta,"2,146 h restantes · capacidad 480 h/semana",2
+3,Ejecutivo,Concentración bad actors (top 9),"75,2%",%,—,Alerta,9 de 60 equipos (15 %) del backlog correctivo,3
+4,Ejecutivo,Disponibilidad de flota,"98,9%",%,"95,0%",OK,3 equipos bajo la meta de 95%,4
+5,Ejecutivo,Horas preventivas + predictivas,"42,6%",%,"75,0%",Bajo meta,Ratio PM+PdM/CM = 0.74,5
+6,Ejecutivo,Repuestos críticos a tiempo (90 días),"88,6%",%,"95,0%",Bajo meta,4 reservas críticas no cubiertas,6
+7,Presupuesto,OPEX 2026 YTD vs. presupuesto,"2,7%",%,—,Sobre presupuesto,Real USD 5.49 M vs. ppto USD 5.35 M,7
+8,Presupuesto,CAPEX 2026 YTD vs. presupuesto,"9,1%",%,—,Sobre presupuesto,Real USD 1.87 M vs. ppto USD 1.72 M,8
+9,Parada,Duración parada mayor 2027,224 h,h,—,Planificada,44 actividades · 12 críticas,9
+10,Parada,Materiales en riesgo parada 2027,7,líneas,—,Alerta,de 18 líneas de material,10
+11,Parada,Riesgos severidad ≥ 15,4,riesgos,—,Alerta,severidad máxima 20,11

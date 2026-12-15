@@ -1,0 +1,5 @@
+﻿parada_id,nombre,tipo,estado,fecha_inicio_plan,fecha_fin_plan,fecha_inicio_real,fecha_fin_real,presupuesto_usd,costo_real_usd,responsable,alcance
+PAR-2025-01,Parada menor 2025: cambio de cóncavas chancadora primaria,Menor,CLSD,2025-07-12 06:00,2025-07-15 06:00,2025-07-12 06:00,2025-07-15 02:00,310000.0,298000.0,M. Salazar,Chancado primario
+PAR-2026-02,Parada menor 2026: filtros y espesadores,Menor,CLSD,2026-09-19 06:00,2026-09-21 18:00,2026-09-19 06:00,2026-09-22 00:00,145000.0,151000.0,L. Paredes,Espesamiento y filtrado
+PAR-2026-01,Parada mayor 2026: reline SAG y mantenimiento integral,Mayor,CLSD,2026-05-04 06:00,2026-05-13 14:00,2026-05-04 06:00,2026-05-15 02:00,1051345.44,1173527.64,M. Salazar,"Molienda, chancado, flotación y servicios"
+PAR-2027-01,"Parada mayor 2027: reline SAG, cóncavas y flotación",Mayor,PLANIFICADA,2027-01-18 06:00,2027-01-27 14:00,,,1070814.8,,M. Salazar,"Molienda, chancado, flotación, espesamiento y servicios"

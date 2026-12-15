@@ -1,0 +1,11 @@
+﻿parametro,valor,unidad,descripcion
+fecha_corte,2026-12-13,fecha,Fecha de corte del snapshot (cierre semana ISO 2026-W50)
+inicio_historico,2025-01-01,fecha,Inicio del histórico simulado
+semana_corte,2026-W50,texto,Semana ISO de corte
+capacidad_semanal_h,480.0,horas-hombre/semana,Capacidad neta semanal para órdenes de mantenimiento
+tarifa_mano_obra_interna,42.0,USD/hora,Costo cargado por hora-hombre interna
+meta_cumplimiento_programa,0.9,fracción,Meta de cumplimiento del programa semanal
+meta_disponibilidad,0.95,fracción,Meta de disponibilidad operativa
+meta_backlog_semanas,4.0,semanas-hombre,Backlog máximo objetivo
+meta_repuestos_criticos,0.95,fracción,Meta de disponibilidad de repuestos críticos antes de ejecutar
+meta_ratio_preventivo,0.75,fracción,Meta de participación de horas preventivas + predictivas

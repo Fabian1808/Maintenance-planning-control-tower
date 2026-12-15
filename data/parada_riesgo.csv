@@ -1,0 +1,19 @@
+﻿riesgo_id,parada_id,actividad_id,riesgo,categoria,probabilidad,impacto,severidad,mitigacion,responsable,estado
+2026-R-01,PAR-2026-01,A050,Grieta en carcasa del SAG detectada en inspección,Técnico,4,5,20,Soldadura calificada y extensión de parada,Ingeniería de Mantenimiento,Materializado
+2026-R-02,PAR-2026-01,A070,Retraso en llegada de revestimientos SAG,Suministro,3,5,15,Embarque aéreo parcial y reprogramación,Logística,Cerrado
+2026-R-03,PAR-2026-01,D020,Baja productividad en cambio de cóncavas,Operacional,3,3,9,Refuerzo de cuadrilla,Planificación de Parada,Materializado
+2026-R-04,PAR-2026-01,G020,Variador de frecuencia con entrega tardía,Suministro,2,4,8,Bypass temporal,Eléctrica,Cerrado
+2026-R-05,PAR-2026-01,Todas,Condiciones climáticas adversas,Clima,2,2,4,Coberturas,Planificación de Parada,Cerrado
+2026-R-06,PAR-2026-01,Z010,Arranque integrado fuera de parámetros,Técnico,3,3,9,Pruebas por sub-sistema,Operaciones,Cerrado
+2027-R-01,PAR-2027-01,A070,Entrega tardía de revestimientos SAG,Suministro,4,5,20,"Acelerar embarque, inspección en fábrica y stock de seguridad de pernos",Logística / ME Elecmetal,Abierto
+2027-R-02,PAR-2027-01,A065,Hallazgo de grietas en carcasa del SAG,Técnico,3,5,15,Inspección ultrasónica previa y procedimiento de soldadura calificado,Ingeniería de Mantenimiento,Abierto
+2027-R-03,PAR-2027-01,A070,Fatiga de la cuadrilla en turnos de 12 horas,Personas,4,3,12,"Plan de rotación, cobertura de contratista y control de horas acumuladas",Seguridad Industrial,Abierto
+2027-R-04,PAR-2027-01,C020,Sellos de bomba de pulpa sin stock,Suministro,4,4,16,Compra urgente y alternativa de reparación en taller,Almacén / Procura,Abierto
+2027-R-05,PAR-2027-01,G020,Variador de frecuencia no disponible,Suministro,3,5,15,Confirmar fecha de entrega y plan de bypass temporal,Eléctrica,Abierto
+2027-R-06,PAR-2027-01,D020,Retraso por izaje de cóncavas,Operacional,3,4,12,Grúa de 250 t reservada y prueba de izaje previa,Planificación de Parada,Abierto
+2027-R-07,PAR-2027-01,E050,Curado epóxico incompleto por humedad,Calidad,3,3,9,Control de humedad y curado acelerado,Calidad,Abierto
+2027-R-08,PAR-2027-01,A020,Derrame de pulpa durante drenaje,Ambiental,3,3,9,Diques de contención y neutralización,Medio Ambiente,Abierto
+2027-R-09,PAR-2027-01,Todas,Lluvias intensas afectan trabajos en chancado,Clima,2,3,6,Coberturas y reprogramación de actividades exteriores,Planificación de Parada,Abierto
+2027-R-10,PAR-2027-01,Z010,Falla en arranque integrado,Técnico,3,4,12,Pruebas por subsistema y mesa de arranque,Operaciones,Abierto
+2027-R-11,PAR-2027-01,A030,Atrapamiento durante desarme de tapas,Seguridad,2,5,10,"Procedimiento de izaje, bloqueo y vigía",Seguridad Industrial,Abierto
+2027-R-12,PAR-2027-01,G030,Instrumentación sin calibración trazable,Calidad,2,3,6,Verificar certificados antes del montaje,Instrumentación,Abierto
