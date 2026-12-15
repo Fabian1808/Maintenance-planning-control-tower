@@ -9,6 +9,8 @@
 ![Power BI](https://img.shields.io/badge/Dashboard-Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![Licencia](https://img.shields.io/badge/Licencia-MIT-green)
 
+**[▶ Ver el tablero en línea](https://app.powerbi.com/view?r=eyJrIjoiNmZhZmI0ZGEtZmZlNS00YTlhLTkxMGMtY2U1YmVkN2VhYjZjIiwidCI6ImM0YTY2YzM0LTJiYjctNDUxZi04YmUxLWIyYzI2YTQzMDE1OCIsImMiOjR9)** · sin instalación, directo en el navegador.
+
 ---
 
 ## 1. Qué resuelve
@@ -125,6 +127,8 @@ print(pd.read_sql("SELECT * FROM v_kpi_ejecutivo", con))
 
 ## 6. Tablero de Power BI
 
+**Ver en línea:** https://app.powerbi.com/view?r=eyJrIjoiNmZhZmI0ZGEtZmZlNS00YTlhLTkxMGMtY2U1YmVkN2VhYjZjIiwidCI6ImM0YTY2YzM0LTJiYjctNDUxZi04YmUxLWIyYzI2YTQzMDE1OCIsImMiOjR9
+
 El archivo `powerbi/Control_Tower_Mantenimiento.pbix` contiene un modelo embebido y un informe de **6 páginas / 69 visuales**, generado de forma reproducible:
 
 | Página | Pregunta de decisión | Visuales principales |
@@ -144,6 +148,8 @@ python src/build_powerbi_report.py
 ```
 
 `build_powerbi_report.py` conserva el `DataModel` y reemplaza únicamente `Report/Layout`. Antes de escribir, guarda una copia en `powerbi/_backup/` y deja el layout legible en `powerbi/layout_reporte.json`. Usa `--dry-run` para auditar sin tocar el PBIX.
+
+> La versión en línea se publicó con **Publicar en la web**. Si regeneras el layout, vuelve a abrir el PBIX en Power BI Desktop y usa `Inicio → Publicar` para actualizar el enlace; la URL se mantiene.
 
 ## 7. Notebooks
 

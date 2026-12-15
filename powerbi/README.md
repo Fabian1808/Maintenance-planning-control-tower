@@ -2,6 +2,8 @@
 
 `Control_Tower_Mantenimiento.pbix` contiene el modelo semántico embebido y el informe de **6 páginas / 69 visuales**.
 
+**Ver en línea (Publicar en la web):** https://app.powerbi.com/view?r=eyJrIjoiNmZhZmI0ZGEtZmZlNS00YTlhLTkxMGMtY2U1YmVkN2VhYjZjIiwidCI6ImM0YTY2YzM0LTJiYjctNDUxZi04YmUxLWIyYzI2YTQzMDE1OCIsImMiOjR9
+
 ## Contenido
 
 | Archivo / carpeta | Uso |
