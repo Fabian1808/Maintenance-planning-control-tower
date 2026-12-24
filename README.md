@@ -8,6 +8,7 @@
 ![SQLite](https://img.shields.io/badge/SQL-SQLite-003B57?logo=sqlite&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Dashboard-Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![Licencia](https://img.shields.io/badge/Licencia-MIT-green)
+[![CI](https://github.com/Fabian1808/Maintenance-planning-control-tower/actions/workflows/ci.yml/badge.svg)](https://github.com/Fabian1808/Maintenance-planning-control-tower/actions/workflows/ci.yml)
 
 **[▶ Ver el tablero en línea](https://app.powerbi.com/view?r=eyJrIjoiNmZhZmI0ZGEtZmZlNS00YTlhLTkxMGMtY2U1YmVkN2VhYjZjIiwidCI6ImM0YTY2YzM0LTJiYjctNDUxZi04YmUxLWIyYzI2YTQzMDE1OCIsImMiOjR9)** · sin instalación, directo en el navegador.
 
@@ -86,23 +87,27 @@ src/generate_data.py          CSV sintéticos con semilla reproducible
 
 ## 5. Cómo reproducirlo
 
-Requisitos: **Python 3.13+** (o 3.11+) y, para abrir el tablero, **Power BI Desktop** (opcional).
+Requisitos: **Python 3.11+** (probado con 3.12/3.13) y, para abrir o regenerar el tablero, **Power BI Desktop** (opcional).
 
-```powershell
+```bash
 python -m venv .venv
+# Linux / macOS
+source .venv/bin/activate
+# Windows (PowerShell)
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
 
 Pipeline completo:
 
-```powershell
-python src/generate_data.py       # regenera los CSV (semilla fija)
-python src/kpis.py                # KPIs en JSON + Markdown
-python src/load_sqlite.py         # SQLite, vistas y 42 controles
-python src/build_powerbi_model.py # 29 tablas agregadas y 34 medidas DAX
-python src/build_powerbi_report.py# layout de 6 páginas dentro del PBIX
-python src/build_notebooks.py     # notebooks ejecutados y PNG (opcional)
+```bash
+python src/generate_data.py        # regenera los CSV (semilla fija)
+python src/kpis.py                 # KPIs en JSON + Markdown
+python src/load_sqlite.py          # SQLite, vistas y 42 controles
+python src/build_powerbi_model.py  # 29 tablas agregadas y 34 medidas DAX
+python src/build_powerbi_report.py # layout de 6 páginas dentro del PBIX
+python src/build_notebooks.py      # notebooks ejecutados y PNG (opcional)
+pytest -q                          # tests de KPIs, SQL y PBIX
 ```
 
 > `generate_data.py` es determinista: con la semilla `20261214` vuelve a producir exactamente los mismos datos. Si no necesitas regenerar los CSV, puedes ejecutar solo `kpis.py`, `load_sqlite.py` y los scripts de Power BI.
@@ -113,7 +118,7 @@ python src/build_notebooks.py     # notebooks ejecutados y PNG (opcional)
 
 La base `data/maintenance.db` se puede abrir con cualquier cliente SQLite. Por ejemplo:
 
-```powershell
+```bash
 sqlite3 data/maintenance.db ".read sql/03_consultas_kpi.sql"
 ```
 
@@ -142,7 +147,7 @@ El archivo `powerbi/Control_Tower_Mantenimiento.pbix` contiene un modelo embebid
 
 Para regenerar solo el informe:
 
-```powershell
+```bash
 python src/build_powerbi_model.py
 python src/build_powerbi_report.py
 ```
@@ -199,6 +204,7 @@ Documentación detallada: [`docs/modelo_datos.md`](docs/modelo_datos.md), [`docs
 - **Semilla fija** (`20261214`) para regenerar los datos.
 - **KPIs versionados** en `data/kpi_snapshot.json` y `data/sql_kpi_snapshot.json`.
 - **Layout del tablero auditable** en `powerbi/layout_reporte.json`.
+- **Suite pytest** (`tests/`): valida que el snapshot de KPIs coincida con `src/kpis.py`, que los 42 controles SQL devuelvan 0 fallas, las claves foráneas y las 6 páginas/69 visuales del PBIX. Se ejecuta en GitHub Actions.
 - **Auditoría del PBIX** con `python src/audit_pbix.py` (requiere `pip install pbixray`): compara tablas, columnas, filas, medidas y referencias del informe.
 - **Copia de seguridad automática** del PBIX antes de inyectar el layout.
 
@@ -214,6 +220,7 @@ Documentación detallada: [`docs/modelo_datos.md`](docs/modelo_datos.md), [`docs
 - [x] Layout del tablero de 6 páginas y script de inyección reproducible.
 - [x] Auditoría de consistencia modelo/PBIX/layout.
 - [x] Documentación de proceso, glosario y resultados.
+- [x] Tests automatizados de KPIs, controles SQL, integridad SQLite y estructura del PBIX, ejecutados en CI.
 
 **Pendiente / opcional**
 
@@ -222,11 +229,10 @@ Documentación detallada: [`docs/modelo_datos.md`](docs/modelo_datos.md), [`docs
 - [ ] Validar el render final en Power BI Desktop y ajustar formatos visuales si hace falta (el entorno de desarrollo no tiene Power BI Desktop instalado).
 - [ ] Exportar capturas o PDF del tablero para el portafolio.
 - [ ] Publicar el PBIX en Power BI Service con un gateway o actualización programada.
-- [ ] Agregar tests automatizados de los KPIs y del layout (pytest).
 - [ ] Incorporar escenarios what-if de capacidad y presupuesto.
 
 ## 11. Autor y licencia
 
-Proyecto de portafolio de **F. Fabianu**. Distribuido bajo licencia [MIT](LICENSE).
+Proyecto de portafolio de **Fabian Urteaga Ramírez**. Distribuido bajo licencia [MIT](LICENSE).
 
 > Si este repositorio te resulta útil, ten en cuenta que los datos son sintéticos: los resultados sirven para demostrar metodología, no para tomar decisiones sobre una planta real.
