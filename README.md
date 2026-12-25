@@ -227,6 +227,7 @@ Documentación detallada: [`docs/modelo_datos.md`](docs/modelo_datos.md), [`docs
 - [ ] Automatizar la reconstrucción del `DataModel` del PBIX desde `modelo_dax.json` (hoy el script conserva el modelo embebido y solo regenera el layout).
 - [ ] Crear las 9 relaciones del modelo en el PBIX (están definidas en `modelo_dax.json`, pero el modelo embebido actual no las incluye).
 - [ ] Validar el render final en Power BI Desktop y ajustar formatos visuales si hace falta (el entorno de desarrollo no tiene Power BI Desktop instalado).
+- [ ] Corregir la tarjeta **«Órdenes bloqueadas»** del tablero publicado: muestra «(En blanco)» aunque el snapshot y los CSV contienen 4 órdenes bloqueadas; requiere refrescar el modelo en Power BI Desktop y republicar.
 - [ ] Exportar capturas o PDF del tablero para el portafolio.
 - [ ] Publicar el PBIX en Power BI Service con un gateway o actualización programada.
 - [ ] Incorporar escenarios what-if de capacidad y presupuesto.
