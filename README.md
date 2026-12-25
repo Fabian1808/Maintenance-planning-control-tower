@@ -108,6 +108,7 @@ python src/build_powerbi_model.py  # 29 tablas agregadas y 34 medidas DAX
 python src/build_powerbi_report.py # layout de 6 páginas dentro del PBIX
 python src/build_notebooks.py      # notebooks ejecutados y PNG (opcional)
 pytest -q                          # tests de KPIs, SQL y PBIX
+ruff check src tests               # lint (config en ruff.toml)
 ```
 
 > `generate_data.py` es determinista: con la semilla `20261214` vuelve a producir exactamente los mismos datos. Si no necesitas regenerar los CSV, puedes ejecutar solo `kpis.py`, `load_sqlite.py` y los scripts de Power BI.
@@ -204,7 +205,7 @@ Documentación detallada: [`docs/modelo_datos.md`](docs/modelo_datos.md), [`docs
 - **Semilla fija** (`20261214`) para regenerar los datos.
 - **KPIs versionados** en `data/kpi_snapshot.json` y `data/sql_kpi_snapshot.json`.
 - **Layout del tablero auditable** en `powerbi/layout_reporte.json`.
-- **Suite pytest** (`tests/`): valida que el snapshot de KPIs coincida con `src/kpis.py`, que los 42 controles SQL devuelvan 0 fallas, las claves foráneas y las 6 páginas/69 visuales del PBIX. Se ejecuta en GitHub Actions.
+- **Suite pytest** (`tests/`): valida que el snapshot de KPIs coincida con `src/kpis.py`, que los 42 controles SQL devuelvan 0 fallas, las claves foráneas y las 6 páginas/69 visuales del PBIX. Se ejecuta en GitHub Actions junto con **Ruff** (`ruff check src tests`).
 - **Auditoría del PBIX** con `python src/audit_pbix.py` (requiere `pip install pbixray`): compara tablas, columnas, filas, medidas y referencias del informe.
 - **Copia de seguridad automática** del PBIX antes de inyectar el layout.
 
@@ -220,7 +221,7 @@ Documentación detallada: [`docs/modelo_datos.md`](docs/modelo_datos.md), [`docs
 - [x] Layout del tablero de 6 páginas y script de inyección reproducible.
 - [x] Auditoría de consistencia modelo/PBIX/layout.
 - [x] Documentación de proceso, glosario y resultados.
-- [x] Tests automatizados de KPIs, controles SQL, integridad SQLite y estructura del PBIX, ejecutados en CI.
+- [x] Tests automatizados de KPIs, controles SQL, integridad SQLite y estructura del PBIX, ejecutados en CI con lint Ruff.
 
 **Pendiente / opcional**
 

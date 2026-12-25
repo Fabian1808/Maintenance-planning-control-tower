@@ -204,8 +204,6 @@ def compute_all(base_dir: Path = BASE_DIR) -> dict:
     }
 
     # ------------------------------------------------------------------ 6. Costo real vs presupuesto OPEX / CAPEX
-    ini_2026 = date(2026, 1, 1)
-    dias_2026 = (FECHA_CORTE - ini_2026).days + 1
     frac_mes_corte = FECHA_CORTE.day / 31.0  # diciembre 2026
 
     def ejecutado_presupuesto(anio: int, prorratear: bool) -> dict:

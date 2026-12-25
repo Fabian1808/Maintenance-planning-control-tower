@@ -551,7 +551,6 @@ def construir_planes(equipos: pd.DataFrame) -> pd.DataFrame:
     rows = []
     seq = 0
     for _, eq in equipos.iterrows():
-        meta = TIPO_META[eq["tipo_equipo"]]
         for (nombre, estrategia, tipo_orden, intervalo, horas, duracion, mat_clave) in PLANES_POR_TIPO[eq["tipo_equipo"]]:
             seq += 1
             # Primera ejecución dentro de los primeros `intervalo` días de 2025
@@ -664,8 +663,6 @@ def generar_mantenimiento(equipos: pd.DataFrame, planes: pd.DataFrame,
 
     seq = dict(aufnr=40000000, qmnum=10000000, rsnum=50000000, aufpl=3000000000)
     corte_dt = CORTE_DT
-    progs_semana = [w for w in range(1, 53) if not (w == 51 or w == 52)]
-    semanas_2026_hist = list(range(1, SEMANA_CORTE[1] + 1))
 
     def nuevo_aufnr() -> str:
         seq["aufnr"] += 1
@@ -1037,8 +1034,6 @@ def generar_mantenimiento(equipos: pd.DataFrame, planes: pd.DataFrame,
                 falla_a_orden(eqrow, f, modo, desc, mult_dt, mult_lab)
 
     # ---------------- Asegurar backlog correctivo en bad actors ----------------
-    ordenes_idx = {o["aufnr"]: o for o in orders}
-
     def abrir_orden(o: dict) -> None:
         o["estado_sistema"] = "PCNF"
         o["fecha_fin_real"] = None

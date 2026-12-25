@@ -13,7 +13,6 @@ inyecta en la copia de trabajo del PBIX.
 
 from __future__ import annotations
 
-import io
 import json
 import shutil
 import zipfile
